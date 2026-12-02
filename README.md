@@ -87,7 +87,7 @@ Edit `data/projects.ts` to add your projects and update contact details.
 Update the color palette in `tailwind.config.js`:
 ```javascript
 colors: {
-  "accent-orange": "#fe7b02",
+  "accent": "#60a5fa",
   "accent-blue": "#2a1ed5",
   // ... add your colors
 }

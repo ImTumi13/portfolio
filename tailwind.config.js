@@ -15,7 +15,7 @@ module.exports = {
         muted: "rgba(255,255,255,0.55)",
         "muted-2": "rgba(255,255,255,0.35)",
         "muted-3": "rgba(255,255,255,0.2)",
-        accent: "#fe7b02",
+        accent: "#60a5fa",
       },
       fontFamily: {
         serif: ["Instrument Serif", "Georgia", "serif"],

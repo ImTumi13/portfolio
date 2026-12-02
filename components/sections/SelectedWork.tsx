@@ -25,8 +25,8 @@ export default function SelectedWork() {
               slug={project.slug}
               title={project.title}
               category={project.category}
-              description={project.description}
-              image={project.image}
+              description={project.subtitle}
+              image={project.heroImage}
               index={index}
             />
           ))}
