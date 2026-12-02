@@ -200,34 +200,119 @@ export const projects: Project[] = [
   },
   {
     slug: "veebeez",
-    title: "Veebeez Admin Dashboard",
-    client: "",
+    title: "Veebeez - Beauty Commerce System",
+    client: "Veebeez",
     eyebrow: "CASE STUDY",
-    subtitle: "An end-to-end admin suite for a luxury beauty e-commerce brand.",
-    heroImage: "/images/food-delivery.png",
+    subtitle:
+      "A connected storefront and operations system for a luxury beauty commerce brand.",
+    heroImage: "/images/veebeez-storefront.png",
     url: "",
     stats: [
-      { value: "10 weeks", label: "Timeline" },
-      { value: "2025", label: "Year" },
+      { value: "12 weeks", label: "Timeline" },
+      { value: "2026", label: "Year" },
       { value: "Lead", label: "Team" },
-      { value: "App", label: "Category" },
+      { value: "11 modules", label: "Scope" },
     ],
-    timeline: "10 weeks · 2025",
-    role: "Lead Product Designer — design system, component architecture, and high-fidelity UI across 11 modules.",
-    stack: [], // TODO: add the tools and technologies used.
-    links: [], // TODO: add outbound project links.
+    timeline: "12 weeks · 2026",
+    role:
+      "Lead Product Designer - product strategy, UX architecture, design system, and high-fidelity UI across the customer and admin experiences.",
+    stack: ["Product strategy", "UX/UI design", "Design systems", "Dashboard design"],
+    links: [],
     overview: [
-      "Veebeez was managing a rapidly growing luxury beauty catalogue across three spreadsheets, a WhatsApp group, and a manual order tracking sheet. Staff spent over 2 hours daily reconciling stock and order status. The business needed a single, brandable admin tool that felt as premium as the customer-facing storefront — without the friction of generic SaaS dashboards.",
+      "Veebeez needed more than a storefront. The brand was growing across beauty, hair, skincare, and tools, while the team was still coordinating products, orders, and stock across disconnected tools.",
+      "I designed a connected commerce experience that carries the warm, editorial feel of the customer-facing store into a practical management suite. The result brings discovery, fulfilment, analytics, and inventory control into one coherent system.",
     ],
-    appCards: [], // TODO: add supporting screen cards.
-    features: [], // TODO: add feature case studies and screenshots.
+    appCards: [
+      {
+        image: "/images/veebeez-orders.png",
+        title: "Order history and management",
+        description: "A clear order timeline with status, fulfilment details, and totals visible at a glance.",
+      },
+      {
+        image: "/images/veebeez-dashboard.png",
+        title: "Sales performance dashboard",
+        description: "A focused operational snapshot for tracking sales, orders, categories, and recent activity.",
+      },
+      {
+        image: "/images/veebeez-inventory-overview.png",
+        title: "Inventory overview",
+        description: "Stock health, movement, reorder signals, and audit actions brought into one workspace.",
+      },
+    ],
+    features: [
+      {
+        eyebrow: "01 - CUSTOMER EXPERIENCE",
+        title: "A storefront that feels like the brand.",
+        body: "The customer experience uses warm neutrals, oversized editorial type, and product-led browsing to make a large catalogue feel considered rather than crowded.",
+        bullets: [
+          "Clear paths from featured bundles to category browsing",
+          "Product cards that keep rating, category, description, and price together",
+          "A consistent visual language across beauty, hair, skincare, and accessories",
+        ],
+        desktopImage: "/images/veebeez-storefront.png",
+        mobileImages: [],
+        ctaLabel: "",
+        ctaUrl: "",
+      },
+      {
+        eyebrow: "02 - OPERATIONS",
+        title: "Inventory decisions, without the guesswork.",
+        body: "The inventory workspace turns stock status into clear next actions. Critical, low-stock, and adequate states are separated so teams can move from overview to adjustment quickly.",
+        bullets: [
+          "At-a-glance stock health and fulfilment pipeline",
+          "Inventory movement and audit summaries for operational context",
+          "Clear entry points for adjusting stock and reviewing reports",
+        ],
+        desktopImage: "/images/veebeez-inventory-overview.png",
+        mobileImages: [],
+        ctaLabel: "",
+        ctaUrl: "",
+      },
+      {
+        eyebrow: "03 - CONTROL",
+        title: "Every adjustment has a reason.",
+        body: "The adjustment flow makes stock changes traceable. Teams select a reason, enter a quantity, add required notes, and preview the new stock level before syncing.",
+        bullets: [
+          "Supported reasons for corrections, damage, returns, transfers, and giveaways",
+          "A live quantity summary prevents accidental updates",
+          "Required notes create a lightweight audit trail",
+        ],
+        desktopImage: "/images/veebeez-stock-adjustment.png",
+        mobileImages: [],
+        ctaLabel: "",
+        ctaUrl: "",
+      },
+    ],
+    highlights: [
+      {
+        title: "One brand, two audiences",
+        description: "The storefront and management suite share the same visual system while serving very different jobs.",
+      },
+      {
+        title: "Designed for action",
+        description: "Dashboard summaries lead directly to the next useful task: review, adjust, audit, or fulfil.",
+      },
+    ],
+    designNotes: {
+      image: "/images/veebeez-inventory-status.png",
+      caption: "Inventory status keeps pending orders, low stock, out-of-stock items, and returns in one operational view.",
+      notes: [
+        "Status cards use colour and language together so important states remain legible without relying on colour alone.",
+        "The layout moves from summary metrics to product detail, then to stock variation and shipping context.",
+      ],
+    },
     challenges: [
-      "Challenge: Generic admin tools (Shopify, WooCommerce) felt sterile and ignored the brand. Staff also had to context-switch between too many tools to complete a single order.",
+      "Challenge: Generic admin tools felt sterile and forced the team to context-switch between product, order, and inventory tasks.",
+      "Solution: Create a brand-led system with shared patterns, predictable navigation, and operational pages that surface decisions instead of raw data.",
     ],
     finalThoughts:
-      "Stock reconciliation time dropped from 2+ hours to under 30 minutes. The team now processes orders in a single tab. Founder reported the tool finally feels like us.",
-    bullets: [], // TODO: add final takeaways.
-    category: "App Design",
+      "Veebeez became a single, recognisable system for selling products and running the business behind them. The strongest outcome is the continuity between the expressive storefront and the calm, task-focused admin experience.",
+    bullets: [
+      "A scalable foundation for future catalogue, fulfilment, and reporting modules",
+      "A more confident inventory workflow for a growing product range",
+      "A premium visual language carried consistently across customer and internal tools",
+    ],
+    category: "Product Design",
   },
 ];
 
