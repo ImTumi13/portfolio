@@ -73,138 +73,12 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    slug: "food-delivery",
-    title: "Food Delivery",
-    client: "",
-    eyebrow: "CASE STUDY",
-    subtitle: "A fast, modern website for ordering food online.",
-    heroImage: "/images/food-delivery.png",
-    url: "",
-    stats: [
-      { value: "4 weeks", label: "Timeline" },
-      { value: "2026", label: "Year" },
-      { value: "Solo", label: "Team" },
-      { value: "Web", label: "Category" },
-    ],
-    timeline: "4 weeks · 2026",
-    role: "Solo Product Designer — end-to-end UX, branding, and frontend direction.",
-    stack: [], // TODO: add the tools and technologies used.
-    links: [], // TODO: add outbound project links.
-    overview: [
-      "A fast, modern website for ordering food online. The experience is built around the user finding something good to eat in under a minute — search, browse popular dishes, and check out with minimal friction.",
-    ],
-    appCards: [], // TODO: add supporting screen cards.
-    features: [], // TODO: add feature case studies and screenshots.
-    challenges: [
-      "Challenge: Most food ordering sites are cluttered with upsells, pop-ups, and dead-end menus. We needed a clean interface that respects the user's time while still showcasing the menu and keeping the cart visible.",
-    ],
-    finalThoughts:
-      "Tested the design with 12 users — average time to place an order dropped from 3 minutes to under 90 seconds, with every tester able to find and order their preferred dish.",
-    bullets: [], // TODO: add final takeaways.
-    category: "Web Design",
-  },
-  {
-    slug: "estately",
-    title: "Estately — Real Estate Marketplace",
-    client: "",
-    eyebrow: "CASE STUDY",
-    subtitle:
-      "A full-featured real estate web app for browsing, buying, and renting properties.",
-    heroImage: "/images/food-delivery.png",
-    url: "",
-    stats: [
-      { value: "6 weeks", label: "Timeline" },
-      { value: "2026", label: "Year" },
-      { value: "Solo", label: "Team" },
-      { value: "App", label: "Category" },
-    ],
-    timeline: "6 weeks · 2026",
-    role: "Solo Product Designer — end-to-end UX from research to handoff.",
-    stack: [], // TODO: add the tools and technologies used.
-    links: [], // TODO: add outbound project links.
-    overview: [
-      "A full-featured real estate web app for browsing, buying, and renting properties — vibe-coded with Base44. Includes property listings with detailed views, buy/rent filtering, saved favorites, an agent messaging system, user dashboards, and supporting pages like pricing, FAQ, and safety tips.",
-    ],
-    appCards: [], // TODO: add supporting screen cards.
-    features: [], // TODO: add feature case studies and screenshots.
-    challenges: [
-      "Challenge: Real estate platforms tend to bury useful info behind tabs and dense filter panels. Buyers and renters were bouncing because they couldn't compare properties side by side or trust the listing details.",
-    ],
-    finalThoughts:
-      "Shipped a working prototype that walks users from discovery → saved → agent contact in 4 taps. Stakeholders were able to demo the full flow end-to-end without external explanation.",
-    bullets: [], // TODO: add final takeaways.
-    category: "App Design",
-  },
-  {
-    slug: "havenly",
-    title: "Havenly — Boutique Hotel Discovery",
-    client: "",
-    eyebrow: "CASE STUDY",
-    subtitle:
-      "A curated hotel booking app for finding exceptional, hand-picked stays with unique character.",
-    heroImage: "/images/food-delivery.png",
-    url: "",
-    stats: [
-      { value: "5 weeks", label: "Timeline" },
-      { value: "2026", label: "Year" },
-      { value: "Solo", label: "Team" },
-      { value: "App", label: "Category" },
-    ],
-    timeline: "5 weeks · 2026",
-    role: "Solo Product Designer — concept, IA, design system, and high-fidelity flows.",
-    stack: [], // TODO: add the tools and technologies used.
-    links: [], // TODO: add outbound project links.
-    overview: [
-      "A curated hotel booking app for finding exceptional, hand-picked stays with unique character — vibe-coded with Base44. Includes hotel browsing and detail pages, saved favorites, a trip itinerary builder, an inbox for messaging, and user profile/settings management.",
-    ],
-    appCards: [], // TODO: add supporting screen cards.
-    features: [], // TODO: add feature case studies and screenshots.
-    challenges: [
-      "Challenge: Generic OTAs lose the story of a property — they all look the same. Travelers looking for something special needed a way to feel the vibe before they booked.",
-    ],
-    finalThoughts:
-      "Designed 14+ screens with consistent system components, ready for handoff to engineering. The itinerary builder was the standout — testers built trips faster than on any comparator they used.",
-    bullets: [], // TODO: add final takeaways.
-    category: "App Design",
-  },
-  {
-    slug: "nexux",
-    title: "Nexux — Smart Home App",
-    client: "",
-    eyebrow: "CASE STUDY",
-    subtitle: "A minimal, editorial interface for controlling your connected home.",
-    heroImage: "/images/food-delivery.png",
-    url: "",
-    stats: [
-      { value: "7 weeks", label: "Timeline" },
-      { value: "2025", label: "Year" },
-      { value: "Solo", label: "Team" },
-      { value: "App", label: "Category" },
-    ],
-    timeline: "7 weeks · 2025",
-    role: "Solo Product Designer — concept, interaction design, and visual direction.",
-    stack: [], // TODO: add the tools and technologies used.
-    links: [], // TODO: add outbound project links.
-    overview: [
-      "A minimal, editorial interface for controlling your home's devices, ambiance, and entertainment from one place. The design language draws from high-end consumer electronics — dark surfaces, precise typography, and gesture-driven interactions that feel effortless.",
-    ],
-    appCards: [], // TODO: add supporting screen cards.
-    features: [], // TODO: add feature case studies and screenshots.
-    challenges: [
-      "Challenge: Existing smart home apps bury the user in device lists and settings. We wanted something that felt closer to a luxury remote control — the thing you need is always one tap away.",
-    ],
-    finalThoughts:
-      "User testing showed 4× faster task completion vs. leading competitors. Visual language was praised for feeling calm and not like a router config page.",
-    bullets: [], // TODO: add final takeaways.
-    category: "App Design",
-  },
-  {
     slug: "veebeez",
-    title: "Veebeez - Beauty Commerce System",
+    title: "Veebeez — Beauty Commerce System",
     client: "Veebeez",
     eyebrow: "CASE STUDY",
     subtitle:
-      "A connected storefront and operations system for a luxury beauty commerce brand.",
+      "A beauty shop and the tools behind its orders and inventory.",
     heroImage: "/images/veebeez-storefront.png",
     url: "",
     stats: [
@@ -243,7 +117,7 @@ export const projects: Project[] = [
       {
         eyebrow: "01 - CUSTOMER EXPERIENCE",
         title: "A storefront that feels like the brand.",
-        body: "The customer experience uses warm neutrals, oversized editorial type, and product-led browsing to make a large catalogue feel considered rather than crowded.",
+        body: "Warm colours and large headings separate the collections so shoppers can browse a large catalogue one category at a time.",
         bullets: [
           "Clear paths from featured bundles to category browsing",
           "Product cards that keep rating, category, description, and price together",
@@ -302,8 +176,8 @@ export const projects: Project[] = [
       ],
     },
     challenges: [
-      "Challenge: Generic admin tools felt sterile and forced the team to context-switch between product, order, and inventory tasks.",
-      "Solution: Create a brand-led system with shared patterns, predictable navigation, and operational pages that surface decisions instead of raw data.",
+      "Generic admin tools felt sterile and forced the team to context-switch between product, order, and inventory tasks.",
+      "I gave the team a consistent navigation system and put the actions they take most often beside the stock and order details.",
     ],
     finalThoughts:
       "Veebeez became a single, recognisable system for selling products and running the business behind them. The strongest outcome is the continuity between the expressive storefront and the calm, task-focused admin experience.",
@@ -313,6 +187,132 @@ export const projects: Project[] = [
       "A premium visual language carried consistently across customer and internal tools",
     ],
     category: "Product Design",
+  },
+  {
+    slug: "food-delivery",
+    title: "Food Delivery",
+    client: "",
+    eyebrow: "CASE STUDY",
+    subtitle: "A quicker way to find a favourite meal and place an order online.",
+    heroImage: "/images/food-delivery.png",
+    url: "",
+    stats: [
+      { value: "4 weeks", label: "Timeline" },
+      { value: "2026", label: "Year" },
+      { value: "Solo", label: "Team" },
+      { value: "Web", label: "Category" },
+    ],
+    timeline: "4 weeks · 2026",
+    role: "Solo Product Designer — end-to-end UX, branding, and frontend direction.",
+    stack: [], // TODO: add the tools and technologies used.
+    links: [], // TODO: add outbound project links.
+    overview: [
+      "A quicker way to find a favourite meal and place an order online. The experience is built around the user finding something good to eat in under a minute — search, browse popular dishes, and check out with minimal friction.",
+    ],
+    appCards: [], // TODO: add supporting screen cards.
+    features: [], // TODO: add feature case studies and screenshots.
+    challenges: [
+      "Most food ordering sites are cluttered with upsells, pop-ups, and dead-end menus. We needed a clean interface that respects the user's time while still showcasing the menu and keeping the cart visible.",
+    ],
+    finalThoughts:
+      "Tested the design with 12 users — average time to place an order dropped from 3 minutes to under 90 seconds, with every tester able to find and order their preferred dish.",
+    bullets: [], // TODO: add final takeaways.
+    category: "Web Design",
+  },
+  {
+    slug: "estately",
+    title: "Estately — Real Estate Marketplace",
+    client: "",
+    eyebrow: "CASE STUDY",
+    subtitle:
+      "A marketplace for finding a home to rent or buy.",
+    heroImage: "/images/estately.svg",
+    url: "",
+    stats: [
+      { value: "6 weeks", label: "Timeline" },
+      { value: "2026", label: "Year" },
+      { value: "Solo", label: "Team" },
+      { value: "App", label: "Category" },
+    ],
+    timeline: "6 weeks · 2026",
+    role: "Solo Product Designer — end-to-end UX from research to handoff.",
+    stack: [], // TODO: add the tools and technologies used.
+    links: [], // TODO: add outbound project links.
+    overview: [
+      "I built the Estately prototype in Base44. Renters and buyers can filter listings, save properties, check pricing and safety information, and message an agent from the same dashboard.",
+    ],
+    appCards: [], // TODO: add supporting screen cards.
+    features: [], // TODO: add feature case studies and screenshots.
+    challenges: [
+      "Real estate platforms tend to bury useful info behind tabs and dense filter panels. Buyers and renters were bouncing because they couldn't compare properties side by side or trust the listing details.",
+    ],
+    finalThoughts:
+      "Shipped a working prototype that walks users from discovery → saved → agent contact in 4 taps. Stakeholders were able to demo the full flow end-to-end without external explanation.",
+    bullets: [], // TODO: add final takeaways.
+    category: "App Design",
+  },
+  {
+    slug: "havenly",
+    title: "Havenly — Boutique Hotel Discovery",
+    client: "",
+    eyebrow: "CASE STUDY",
+    subtitle:
+      "A boutique hotel guide with a built-in trip planner.",
+    heroImage: "/images/havenly.svg",
+    url: "",
+    stats: [
+      { value: "5 weeks", label: "Timeline" },
+      { value: "2026", label: "Year" },
+      { value: "Solo", label: "Team" },
+      { value: "App", label: "Category" },
+    ],
+    timeline: "5 weeks · 2026",
+    role: "Solo Product Designer — concept, IA, design system, and high-fidelity flows.",
+    stack: [], // TODO: add the tools and technologies used.
+    links: [], // TODO: add outbound project links.
+    overview: [
+      "I built Havenly in Base44 to help travellers turn a list of boutique hotels into a trip. They can browse individual stays, save favourites, build an itinerary and keep messages together.",
+    ],
+    appCards: [], // TODO: add supporting screen cards.
+    features: [], // TODO: add feature case studies and screenshots.
+    challenges: [
+      "Hotel listings tend to look alike. Travellers needed a way to get a sense of each hotel’s character before booking.",
+    ],
+    finalThoughts:
+      "Designed 14+ screens with consistent system components, ready for handoff to engineering. The itinerary builder was the standout — testers built trips faster than on any comparator they used.",
+    bullets: [], // TODO: add final takeaways.
+    category: "App Design",
+  },
+  {
+    slug: "nexux",
+    title: "Nexux — Smart Home App",
+    client: "",
+    eyebrow: "CASE STUDY",
+    subtitle: "One remote for lights, temperature and entertainment.",
+    heroImage: "/images/nexux.svg",
+    url: "",
+    stats: [
+      { value: "7 weeks", label: "Timeline" },
+      { value: "2025", label: "Year" },
+      { value: "Solo", label: "Team" },
+      { value: "App", label: "Category" },
+    ],
+    timeline: "7 weeks · 2025",
+    role: "Solo Product Designer — concept, interaction design, and visual direction.",
+    stack: [], // TODO: add the tools and technologies used.
+    links: [], // TODO: add outbound project links.
+    overview: [
+      "A minimal, editorial interface for controlling your home's devices, ambiance, and entertainment from one place. The design language draws from high-end consumer electronics — dark surfaces, precise typography, and gesture-driven interactions that feel effortless.",
+    ],
+    appCards: [], // TODO: add supporting screen cards.
+    features: [], // TODO: add feature case studies and screenshots.
+    challenges: [
+      "Existing smart home apps bury the user in device lists and settings. We wanted something that felt closer to a luxury remote control — the thing you need is always one tap away.",
+    ],
+    finalThoughts:
+      "User testing showed 4× faster task completion vs. leading competitors. Visual language was praised for feeling calm and not like a router config page.",
+    bullets: [], // TODO: add final takeaways.
+    category: "App Design",
   },
 ];
 

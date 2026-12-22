@@ -26,3 +26,8 @@ export default async function ProjectPage({ params }: PageProps) {
 export function generateStaticParams() {
   return projects.map((project) => ({ slug: project.slug }));
 }
+
+export async function generateMetadata({ params }: PageProps) {
+  const project = getProject((await params).slug);
+  if (project) return { title: project.title, description: project.subtitle };
+}

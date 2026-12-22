@@ -1,158 +1,40 @@
-# Portfolio Website - Next.js + TailwindCSS + Framer Motion
+# Tumi’s product design portfolio
 
-A modern, fully responsive portfolio website built with Next.js, TypeScript, TailwindCSS, and Framer Motion animations.
+A Next.js portfolio with a handwritten introduction, a scroll-driven fountain pen, a drawing surface, and five product design case studies. Built with the App Router, React, TypeScript, CSS and SVG.
 
-## 🎨 Features
+## Local development
 
-- **Modern Design**: Clean and elegant UI with dark theme
-- **Smooth Animations**: Framer Motion transitions on every page
-- **Dynamic Projects**: Project routes with detailed case studies
-- **Responsive**: Mobile-first responsive design
-- **TypeScript**: Full TypeScript support for type safety
-- **Optimized**: Fast loading with Next.js optimization
-- **SEO Friendly**: Proper metadata and structured data
+Use Node.js 22 or 24 and npm.
 
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js 18.0 or later
-- npm or yarn
-
-### Installation
-
-1. **Clone the repository** (or copy the files):
-```bash
-cd "Porfolio Ne"
-```
-
-2. **Install dependencies**:
-```bash
-npm install
-```
-
-3. **Run the development server**:
-```bash
+```sh
+npm ci
 npm run dev
 ```
 
-The application will be available at `http://localhost:3000`
+Open [localhost:3000](http://localhost:3000). Fonts are bundled with the app through Fontsource. The site needs no API keys.
 
-## 📁 Project Structure
+## Production
 
-```
-portfolio/
-├── app/
-│   ├── layout.tsx          # Root layout
-│   ├── page.tsx            # Home page
-│   ├── globals.css         # Global styles
-│   ├── about/
-│   │   └── page.tsx        # About page
-│   ├── contact/
-│   │   └── page.tsx        # Contact page
-│   └── projects/
-│       └── [id]/
-│           └── page.tsx    # Dynamic project page
-├── components/
-│   ├── Navbar.tsx          # Navigation bar
-│   ├── PageTransition.tsx  # Page animation wrapper
-│   └── ProjectCard.tsx     # Project card component
-├── data/
-│   └── projects.ts         # Projects data
-├── public/
-│   └── images/             # Project images
-├── tailwind.config.js      # Tailwind CSS config
-├── tsconfig.json           # TypeScript config
-├── next.config.js          # Next.js config
-└── package.json            # Dependencies
-```
-
-## 🎬 Animation Features
-
-The portfolio uses Framer Motion for smooth transitions:
-
-- **Page transitions** when navigating between routes
-- **Staggered animations** for section content
-- **Hover effects** on cards and buttons
-- **Scroll animations** that trigger when elements come into view
-- **Smooth navigation** with the navbar
-
-All animations respect `prefers-reduced-motion` for accessibility.
-
-## 🛠️ Customization
-
-### Update Personal Information
-Edit `data/projects.ts` to add your projects and update contact details.
-
-### Modify Colors
-Update the color palette in `tailwind.config.js`:
-```javascript
-colors: {
-  "accent": "#60a5fa",
-  "accent-blue": "#2a1ed5",
-  // ... add your colors
-}
-```
-
-### Add Project Images
-Place images in `public/images/` and update the image paths in `data/projects.ts`.
-
-### Customize Contact Methods
-Edit the `contactMethods` array in `app/contact/page.tsx` with your actual contact details.
-
-## 📱 Responsive Design
-
-The portfolio is fully responsive with breakpoints:
-- Mobile: < 640px
-- Tablet: 640px - 1024px
-- Desktop: > 1024px
-
-## ⚡ Performance Tips
-
-1. **Image Optimization**: Use Next.js `Image` component for automatic optimization
-2. **Code Splitting**: Dynamic imports for large components
-3. **CSS**: TailwindCSS purges unused styles for smaller bundle size
-4. **Animations**: All animations use `will-change` for better performance
-
-## 🚀 Deployment
-
-### Deploy to Vercel (Recommended)
-
-1. Push your code to GitHub
-2. Go to [vercel.com](https://vercel.com)
-3. Import your repository
-4. Vercel will automatically detect Next.js and configure settings
-5. Deploy!
-
-### Deploy to Other Platforms
-
-```bash
+```sh
 npm run build
-npm run start
+npm start
 ```
 
-## 📚 Tech Stack
+The production build type-checks the application and generates the home, about and project pages. Use a Next.js host with image optimisation support.
 
-- **Framework**: Next.js 14+
-- **Language**: TypeScript
-- **Styling**: TailwindCSS
-- **Animations**: Framer Motion
-- **Fonts**: Google Fonts (Inter, Instrument Serif, Outfit, Martian Mono)
+## Editing the portfolio
 
-## 🔗 Useful Links
+- Change the introduction, journey, process, tools and contact links in `components/sections/`.
+- Edit the longer biography in `app/about/page.tsx`.
+- Update case studies in `data/projects.ts`. Keep each slug stable to preserve incoming links. Store artwork and screenshots in `public/images/`.
+- The contact button opens a draft in the visitor’s email app. The copy button uses the Clipboard API on HTTPS or localhost.
+- `components/Lettering.tsx` defines the ink shapes and pen paths. `components/InkTrail.tsx` animates the nib, measures chapter positions and honours reduced-motion preferences.
+- The drawing surface in `components/Doodle.tsx` keeps marks in the current page only. No drawings are uploaded or saved.
 
-- [Next.js Documentation](https://nextjs.org/docs)
-- [TailwindCSS Documentation](https://tailwindcss.com/docs)
-- [Framer Motion Documentation](https://www.framer.com/motion/)
-- [TypeScript Documentation](https://www.typescriptlang.org/docs/)
+## Checks
 
-## 📝 License
+Run `npm run typecheck` for a standalone TypeScript check. Test the introduction, drawing and clearing, section links, project navigation, and contact links at mobile and desktop widths. With reduced motion enabled, the cover should appear signed immediately.
+
+## License
 
 This project is open source and available for personal and commercial use.
-
-## 🤝 Support
-
-For questions or issues, feel free to reach out through the contact page or via email.
-
----
-
-**Happy building!** 🎉

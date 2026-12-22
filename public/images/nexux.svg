@@ -1,0 +1,21 @@
+<svg viewBox="0 0 680 500" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <radialGradient id="room"><stop stop-color="#36425e"/><stop offset="1" stop-color="#10131b"/></radialGradient>
+  <linearGradient id="dial" x2="1" y2="1"><stop stop-color="#47536b"/><stop offset=".55" stop-color="#232c40"/><stop offset="1" stop-color="#0c101b"/></linearGradient>
+  <linearGradient id="light"><stop stop-color="#3de5fa"/><stop offset="1" stop-color="#b3aaff"/></linearGradient>
+ </defs>
+ <rect width="680" height="500" fill="url(#room)"/>
+ <g transform="translate(340 250)">
+  <circle r="183" fill="url(#dial)" stroke="#414a5d" stroke-width="2"/>
+  <circle r="159" fill="none" stroke="#0b0e18" stroke-width="10"/>
+  <path d="M-114 110A158 158 0 1 1 154 -37" fill="none" stroke="url(#light)" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="154" cy="-37" r="12" fill="#e3f1fe"/>
+  <circle r="136" fill="none" stroke="#79839a" stroke-width="9" stroke-dasharray="2 11.35"/>
+  <circle r="118" fill="#192030" stroke="#39445b" stroke-width="2"/>
+  <g text-anchor="middle" font-family="Arial,sans-serif">
+   <text font-size="13" letter-spacing="2" y="-55" fill="#b4c2da">LIVING ROOM</text>
+   <text font-size="86" letter-spacing="-4" y="32" fill="#ffffff">22°</text>
+   <text font-size="13" letter-spacing="3" y="69" fill="#62e7f8">COOLING</text>
+  </g>
+ </g>
+</svg>
