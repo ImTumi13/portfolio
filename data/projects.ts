@@ -318,6 +318,42 @@ export const projects: Project[] = [
     ],
     category: "App Design",
   },
+  {
+    slug: "enny-cars",
+    title: "Enny Cars — Automotive brand identity",
+    client: "Enny Cars",
+    eyebrow: "CASE STUDY",
+    subtitle: "A logo, circular badge and business cards for a car dealership.",
+    heroImage: "/images/enny-cars/logo.png",
+    url: "",
+    stats: [],
+    timeline: "",
+    role: "Brand identity design",
+    stack: [],
+    links: [],
+    overview: [
+      "A few white strokes trace the roof, wheels and rear bumper. The black background fills in the windows and doors. A single red tail light gives the eye a place to land.",
+      "In the circular badge, the car and lettering sit closer to the edges. The roof follows the curve of the badge, with the name tucked just below the wheels.",
+    ],
+    appCards: [
+      {
+        image: "/images/enny-cars/card-front.png",
+        title: "Front",
+        description: "White car and Enny Cars lettering on black, above a narrow strip listing three vehicle categories.",
+      },
+      {
+        image: "/images/enny-cars/card-back.png",
+        title: "Back",
+        description: "Enny Cars logo beside a diagonal red line and Ernest Ashoko’s name and role. The phone numbers and email address are hidden.",
+      },
+    ],
+    features: [],
+    challenges: [],
+    finalThoughts:
+      "The front gives the logo centre stage, with a narrow strip for imported used cars, locally used cars and new cars. On the back, the red accent becomes a diagonal divider and a nameplate for the general manager.",
+    bullets: [],
+    category: "Brand Identity",
+  },
 ];
 
 export const getProject = (slug: string): Project | undefined =>

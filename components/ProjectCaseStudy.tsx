@@ -5,6 +5,7 @@ import type { Project } from "@/data/projects";
 import Footer from "./sections/Footer";
 import Veebeez from "./Veebeez";
 import Nexux from "./Nexux";
+import EnnyCars from "./EnnyCars";
 import "./story.css";
 
 function Preview({ src, alt, cover = false }: { src: string; alt: string; cover?: boolean }) {
@@ -31,6 +32,9 @@ export default function ProjectCaseStudy({ project, previous, next }: Props) {
   }
   if (project.slug === "nexux") {
     return <Nexux project={project} previous={previous} next={next} />;
+  }
+  if (project.slug === "enny-cars") {
+    return <EnnyCars project={project} previous={previous} next={next} />;
   }
 
   const [name, detail] = project.title.split(" — ");
