@@ -45,7 +45,7 @@ export default function Navbar() {
       }}
       onBlur={e => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}>
       <div className="navbar">
-        <Link href={home ? "#main" : "/"} className="signature" aria-label="Tumi, home" onClick={() => setOpen(false)}>Tumi<span>.</span></Link>
+        <Link href={home ? "#main" : "/"} className="signature" aria-label="ImLase, home" onClick={() => setOpen(false)}>ImLase<span>.</span></Link>
         {home ? <>
           <button className="menu-button" type="button" ref={menuButton} aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="main-nav" onClick={() => setOpen(!open)}>
             <span/><span/>

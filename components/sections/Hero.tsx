@@ -7,9 +7,9 @@ export default function Hero() {
     <section className="hero" aria-label="Introduction">
       <Doodle />
       <div className="intro">
-        <p className="hello">Hi, I’m Tumi</p>
+        <p className="hello">Hi, I’m ImLase.</p>
         <h1 className="artwork">
-          <span className="sr-only">Portfolio</span>
+          <span className="sr-only">Oluwaseun.</span>
           <Lettering />
           <svg aria-hidden="true" className="rays" viewBox="0 0 70 64" fill="currentColor">
             <path d="M45 37 Q47 34 11 9Q3 7 8 15 Q41 40 45 37ZM39 55Q23 49 2 49Q-3 54 4 55Q30 57 39 55ZM62 27 Q65 24 54 3Q48 -3 48 5Q57 26 62 27Z"/>

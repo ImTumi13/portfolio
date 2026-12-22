@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-23 0 46 398" fill="none">
   <defs>
     <linearGradient id="enamel">
-      <stop stop-color="#010514"/><stop offset=".065" stop-color="#0f1f4a"/>
-      <stop offset=".14" stop-color="#1a326a"/><stop offset=".19" stop-color="#283f78"/>
-      <stop offset=".24" stop-color="#4b6196"/><stop offset=".28" stop-color="#283d77"/>
-      <stop offset=".4" stop-color="#182e65"/><stop offset=".58" stop-color="#112252"/>
-      <stop offset=".81" stop-color="#030e2f"/><stop offset=".94" stop-color="#020923"/><stop offset="1" stop-color="#192654"/>
+      <stop stop-color="#100a08"/><stop offset=".065" stop-color="#382823"/>
+      <stop offset=".14" stop-color="#483630"/><stop offset=".19" stop-color="#624b43"/>
+      <stop offset=".24" stop-color="#907468"/><stop offset=".28" stop-color="#654d44"/>
+      <stop offset=".4" stop-color="#483630"/><stop offset=".58" stop-color="#382821"/>
+      <stop offset=".81" stop-color="#211511"/><stop offset=".94" stop-color="#170e0b"/><stop offset="1" stop-color="#46322c"/>
     </linearGradient>
     <linearGradient id="black">
-      <stop stop-color="#000213"/><stop offset=".22" stop-color="#232e4f"/><stop offset=".28" stop-color="#404f77"/>
-      <stop offset=".36" stop-color="#131932"/><stop offset=".78" stop-color="#020210"/><stop offset="1" stop-color="#20233a"/>
+      <stop stop-color="#0d0907"/><stop offset=".22" stop-color="#3d3029"/><stop offset=".28" stop-color="#685145"/>
+      <stop offset=".36" stop-color="#2a1d19"/><stop offset=".78" stop-color="#0c0806"/><stop offset="1" stop-color="#352722"/>
     </linearGradient>
     <linearGradient id="metal">
       <stop stop-color="#50300d"/><stop offset=".06" stop-color="#dab175"/>
@@ -20,8 +20,8 @@
       <stop offset=".93" stop-color="#ffd582"/><stop offset="1" stop-color="#68451a"/>
     </linearGradient>
     <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#f4f6ff" stop-opacity=".05"/><stop offset=".14" stop-color="#fff" stop-opacity=".45"/>
-      <stop offset=".71" stop-color="#8aa9ff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".32"/>
+      <stop stop-color="#fff8f4" stop-opacity=".05"/><stop offset=".14" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset=".71" stop-color="#e8c3af" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".32"/>
     </linearGradient>
     <linearGradient id="tip" x1="0" y1="0" x2="1" y2=".15">
       <stop stop-color="#794a11"/><stop offset=".12" stop-color="#f1bc64"/><stop offset=".23" stop-color="#fff9c9"/>
@@ -32,16 +32,16 @@
   <!-- Convex lacquer, cap and finial -->
   <path d="M-17 148Q-18 72 -15 18C-14 7 -10 1 0 1C10 1 14 7 15 18Q18 72 17 148Z" fill="url(#enamel)"/>
   <path d="M-14.4 14Q0 9 14.4 14L15 20Q0 15 -15 20Z" fill="url(#metal)" stroke="#523511" stroke-width=".6"/>
-  <path d="M-11.3 10Q-9 3 -1 3Q-8 5 -9 9" fill="#eeeeff" opacity=".65"/>
+  <path d="M-11.3 10Q-9 3 -1 3Q-8 5 -9 9" fill="#fff5ed" opacity=".65"/>
   <path d="M-11 23L-12 133L-7 132L-7 21Z" fill="url(#shine)"/>
   <path d="M-15 145Q-16 250 -13 280L13 280Q16 245 15 145Z" fill="url(#enamel)"/>
   <path d="M-11 158Q-12 240 -9 272L-6 272L-7 158Z" fill="url(#shine)"/>
-  <path d="M-15 150L-15 157Q0 159 15 157L15 150Z" fill="#060617" opacity=".64"/>
+  <path d="M-15 150L-15 157Q0 159 15 157L15 150Z" fill="#130c08" opacity=".64"/>
   <path d="M-17.5 133Q0 130 17.5 133V143Q0 141 -17.5 143Z" fill="url(#metal)" stroke="#5f390c" stroke-width=".65"/>
   <path d="M-17 128Q0 125 17 128V130Q0 127  -17 130ZM-17 146Q0 144 17 146L16.7 149Q0 147 -16.7 149Z" fill="url(#metal)"/>
   <path d="M-16 136Q-3 133 17 136M-16 140Q-3 137 17 140" stroke="#653600" stroke-width=".5"/>
   <!-- The clip sits proud of the cap -->
-  <path d="M0 19Q5 14 10 21L9 111Q5 124 0 112Z" fill="#000517" opacity=".65"/>
+  <path d="M0 19Q5 14 10 21L9 111Q5 124 0 112Z" fill="#130d0a" opacity=".65"/>
   <path d="M-4 18Q-4 12 1 12Q6 12 6 18L5 40L4 100C4 104 9 114 1 115C-7 114 -2 104 -2 100Z" stroke="#66440d" stroke-width=".6" fill="url(#metal)"/>
   <path d="M-2 23L0 104" stroke="#ffefc9" stroke-width="1.3"/>
   <path d="M-13 277H13Q10 320 13 335H-13Q-10 320 -13 277" fill="url(#black)"/>

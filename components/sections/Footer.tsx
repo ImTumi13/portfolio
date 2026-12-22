@@ -37,12 +37,12 @@ export default function Footer({ home = false }: { home?: boolean }) {
           <svg viewBox="0 0 240 155" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
             <path d="M3 113C68 112 211 3 144 11C91 18 31 146 99 149C141 152 203 100 236 46" />
           </svg>
-          Tumi
+          ImLase
           <div><Star /><Star /><Star /></div>
         </div>
 
         <div className={styles.credit}>
-          <p>© {new Date().getFullYear()} Tumi</p>
+          <p>© {new Date().getFullYear()} ImLase</p>
           {!home && <a href="#main">Back to top <Arrow direction="up" /></a>}
         </div>
       </div>

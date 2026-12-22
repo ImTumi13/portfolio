@@ -14,7 +14,7 @@
   color: var(--paper);
   padding-block: clamp(48px, min(5vw, 8svh), 86px) 28px;
   font-size: clamp(15px, 1.1vw, 17px);
-  --rule: 1px solid #fcfaf54d;
+  --rule: 1px solid #FAF7F34d;
 }
 .inner {
   width: min(80%, 1160px);

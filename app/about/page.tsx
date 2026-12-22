@@ -8,7 +8,7 @@ import "@/components/story.css";
 
 export const metadata: Metadata = {
   title: "About Oluwaseun Jephthah",
-  description: "From Canva flyers to digital products. Get to know Tumi, a product designer in Lagos, Nigeria.",
+  description: "From Canva flyers to digital products. Get to know ImLase, a product designer in Lagos, Nigeria.",
 };
 
 export default function AboutPage() {
@@ -19,11 +19,11 @@ export default function AboutPage() {
           <div>
             <p className="chapter-label">About me</p>
             <h1>Oluwaseun<br/><em>Jephthah</em></h1>
-            <p className="body-copy">Most people call me Tumi. I design digital products in Lagos, Nigeria.</p>
+            <p className="body-copy">Most people call me ImLase. I design digital products in Lagos, Nigeria.</p>
             <Link className="inline-link" href="/#work">See my work <Arrow /></Link>
           </div>
           <figure className="paper taped">
-            <Image src="/images/portrait.jpg" alt="Tumi in a green polo and cap" width="420" height="560" />
+            <Image src="/images/portrait.jpg" alt="ImLase in a green polo and cap" width="420" height="560" />
             <figcaption>Hi, it’s me!</figcaption>
           </figure>
         </div>

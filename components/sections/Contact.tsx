@@ -20,7 +20,7 @@ export default function Contact() {
     <section className="chapter contact" id="contact">
       <p className="chapter-label">Contact</p>
       <h2>Let’s make something<br/><em>worth using.</em></h2>
-      <a className="button solid" href={`mailto:${email}`}>Say hi to Tumi <Arrow /></a>
+      <a className="button solid" href={`mailto:${email}`}>Say hi to ImLase <Arrow /></a>
       <div className="sign-off">
         <div className="email-line">
           <span>{email}</span>
@@ -33,7 +33,7 @@ export default function Contact() {
         </div>
         <a className="inline-link" href="https://github.com/ImTumi13" target="_blank" rel="noreferrer">GitHub <Arrow /></a>
       </div>
-      <div className="seal" aria-hidden="true">T</div>
+      <div className="seal" aria-hidden="true">I</div>
     </section>
   );
 }

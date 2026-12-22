@@ -43,7 +43,7 @@
 .brief {
   position: relative;
   height: 100%;
-  background: repeating-linear-gradient(transparent 0 calc(9cqw - 1px), #2445861a calc(9cqw - 1px) 9cqw), #fffbec;
+  background: repeating-linear-gradient(transparent 0 calc(9cqw - 1px), #4836301a calc(9cqw - 1px) 9cqw), #fffbec;
   padding: 6% 7%;
   font-size: 5.9cqw;
   font-weight: 520;
