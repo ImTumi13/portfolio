@@ -4,6 +4,7 @@ import { Arrow } from "./Marks";
 import type { Project } from "@/data/projects";
 import Footer from "./sections/Footer";
 import Veebeez from "./Veebeez";
+import Nexus from "./Nexus";
 import "./story.css";
 
 function Preview({ src, alt, cover = false }: { src: string; alt: string; cover?: boolean }) {
@@ -27,6 +28,9 @@ type Props = { project: Project; previous?: Project; next?: Project };
 export default function ProjectCaseStudy({ project, previous, next }: Props) {
   if (project.slug === "veebeez") {
     return <Veebeez project={project} next={next} previous={previous} />;
+  }
+  if (project.slug === "nexux") {
+    return <Nexus project={project} previous={previous} next={next} />;
   }
 
   const [name, detail] = project.title.split(" — ");

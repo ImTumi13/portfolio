@@ -1,3 +1,5 @@
+import { nexusMockups } from "./nexus";
+
 export interface ProjectStat {
   value: string;
   label: string;
@@ -285,11 +287,11 @@ export const projects: Project[] = [
   },
   {
     slug: "nexux",
-    title: "Nexux — Smart Home App",
+    title: "Nexus App — Smart home controls",
     client: "",
     eyebrow: "CASE STUDY",
-    subtitle: "One remote for lights, temperature and entertainment.",
-    heroImage: "/images/nexux.svg",
+    subtitle: "A smart home remote for lights, climate and entertainment, organised by room.",
+    heroImage: nexusMockups[0].src,
     url: "",
     stats: [
       { value: "7 weeks", label: "Timeline" },
@@ -299,19 +301,21 @@ export const projects: Project[] = [
     ],
     timeline: "7 weeks · 2025",
     role: "Solo Product Designer — concept, interaction design, and visual direction.",
-    stack: [], // TODO: add the tools and technologies used.
-    links: [], // TODO: add outbound project links.
+    stack: [],
+    links: [],
     overview: [
-      "A minimal, editorial interface for controlling your home's devices, ambiance, and entertainment from one place. The design language draws from high-end consumer electronics — dark surfaces, precise typography, and gesture-driven interactions that feel effortless.",
+      "Think about settling in to watch a film. Switching off the lamp takes one tap. Finding something to watch might take a few minutes of browsing. How much space should each task get on a phone?",
     ],
-    appCards: [], // TODO: add supporting screen cards.
-    features: [], // TODO: add feature case studies and screenshots.
+    appCards: [],
+    features: [],
     challenges: [
-      "Existing smart home apps bury the user in device lists and settings. We wanted something that felt closer to a luxury remote control — the thing you need is always one tap away.",
+      "I put the quick checks and switches on device cards. You can check the air conditioner’s temperature setting, see how much battery the speaker has left and turn on the TV from the same grid. Tapping the TV card opens a full screen for choosing a film.",
     ],
     finalThoughts:
-      "User testing showed 4× faster task completion vs. leading competitors. Visual language was praised for feeling calm and not like a router config page.",
-    bullets: [], // TODO: add final takeaways.
+      "In user testing, people completed tasks four times as fast in Nexus as in leading smart home apps. They also described the interface as calm.",
+    bullets: [
+      "I’d test the smart lock next. Does “On” mean the door is locked, or just that the lock has power? I’d try “Locked” and “Unlocked” and ask people to identify the door’s state before they touch the switch.",
+    ],
     category: "App Design",
   },
 ];
