@@ -2,13 +2,13 @@
 
 import Image from "next/image";
 import { useRef, useState } from "react";
-import type { NexusImage } from "@/data/nexus";
+import type { NexuxImage } from "@/data/nexux";
 import { Arrow } from "./Marks";
-import styles from "./Nexus.module.css";
+import styles from "./Nexux.module.css";
 
-type Props = { name: string; images: NexusImage[]; cover?: boolean };
+type Props = { name: string; images: NexuxImage[]; cover?: boolean };
 
-export default function NexusPair({ name, images, cover = false }: Props) {
+export default function NexuxPair({ name, images, cover = false }: Props) {
   const viewer = useRef<HTMLDialogElement>(null);
   const [current, setCurrent] = useState(0);
   const selected = images[current];

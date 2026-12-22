@@ -9,10 +9,10 @@ import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
   title: {
-    default: "ImLase | Product Designer in Lagos",
-    template: "%s | ImLase",
+    default: "Lase | Product Designer in Lagos",
+    template: "%s | Lase",
   },
-  description: "Product design by Oluwaseun (ImLase). Explore web and mobile projects, from food delivery to beauty commerce, and see how I work.",
+  description: "Product design by Oluwaseun (Lase). Explore web and mobile projects, from food delivery to beauty commerce, and see how I work.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

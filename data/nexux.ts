@@ -1,4 +1,4 @@
-export type NexusImage = {
+export type NexuxImage = {
   src: string;
   width: number;
   height: number;
@@ -6,24 +6,24 @@ export type NexusImage = {
   label: string;
 };
 
-export const nexusMockups: NexusImage[] = [
+export const nexuxMockups: NexuxImage[] = [
   {
-    src: "/images/nexus/home-mockup.png",
+    src: "/images/nexux/home-mockup.png",
     width: 2616,
     height: 3504,
-    alt: "Phone against orange panels showing the Nexus Home dashboard with the living room lamp selected.",
+    alt: "Phone against orange panels showing the Nexux Home dashboard with the living room lamp selected.",
     label: "Home",
   },
   {
-    src: "/images/nexus/devices-mockup.png",
+    src: "/images/nexux/devices-mockup.png",
     width: 2226,
     height: 3040,
-    alt: "Angled phone showing a living room photo above four device controls in Nexus.",
+    alt: "Angled phone showing a living room photo above four device controls in Nexux.",
     label: "My Devices",
   },
 ];
 
-export const nexusScreens = [
+export const nexuxScreens = [
   {
     id: "welcome",
     name: "Welcome",
@@ -74,8 +74,8 @@ export const nexusScreens = [
   },
 ];
 
-export function screenImages(screen: typeof nexusScreens[number]): NexusImage[] {
-  const base = `/images/nexus/${screen.id}`;
+export function screenImages(screen: typeof nexuxScreens[number]): NexuxImage[] {
+  const base = `/images/nexux/${screen.id}`;
   return [
     { src: base + ".svg", width: 390, height: 844, label: "Wireframe", alt: screen.wireAlt },
     { src: base + ".png", width: 1179, height: 2556, label: "Final design", alt: screen.alt },

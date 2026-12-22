@@ -20,7 +20,7 @@ export default function Contact() {
     <section className="chapter contact" id="contact">
       <p className="chapter-label">Contact</p>
       <h2>Let’s make something<br/><em>worth using.</em></h2>
-      <a className="button solid" href={`mailto:${email}`}>Say hi to ImLase <Arrow /></a>
+      <a className="button solid" href={`mailto:${email}`}>Say hi to Lase <Arrow /></a>
       <div className="sign-off">
         <div className="email-line">
           <span>{email}</span>

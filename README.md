@@ -1,4 +1,4 @@
-# Product design by Oluwaseun (ImLase)
+# Product design by Oluwaseun (Lase)
 
 A Next.js portfolio with a handwritten introduction, a scroll-driven fountain pen, a drawing surface, and five product design case studies. Built with the App Router, React, TypeScript, CSS and SVG.
 

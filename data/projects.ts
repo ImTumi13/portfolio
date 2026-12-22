@@ -1,4 +1,4 @@
-import { nexusMockups } from "./nexus";
+import { nexuxMockups } from "./nexux";
 
 export interface ProjectStat {
   value: string;
@@ -287,11 +287,11 @@ export const projects: Project[] = [
   },
   {
     slug: "nexux",
-    title: "Nexus App — Smart home controls",
+    title: "Nexux App — Smart home controls",
     client: "",
     eyebrow: "CASE STUDY",
     subtitle: "A smart home remote for lights, climate and entertainment, organised by room.",
-    heroImage: nexusMockups[0].src,
+    heroImage: nexuxMockups[0].src,
     url: "",
     stats: [
       { value: "7 weeks", label: "Timeline" },
@@ -312,7 +312,7 @@ export const projects: Project[] = [
       "I put the quick checks and switches on device cards. You can check the air conditioner’s temperature setting, see how much battery the speaker has left and turn on the TV from the same grid. Tapping the TV card opens a full screen for choosing a film.",
     ],
     finalThoughts:
-      "In user testing, people completed tasks four times as fast in Nexus as in leading smart home apps. They also described the interface as calm.",
+      "In user testing, people completed tasks four times as fast in Nexux as in leading smart home apps. They also described the interface as calm.",
     bullets: [
       "I’d test the smart lock next. Does “On” mean the door is locked, or just that the lock has power? I’d try “Locked” and “Unlocked” and ask people to identify the door’s state before they touch the switch.",
     ],

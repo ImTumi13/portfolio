@@ -7,7 +7,7 @@ export default function Hero() {
     <section className="hero" aria-label="Introduction">
       <Doodle />
       <div className="intro">
-        <p className="hello">Hi, I’m ImLase.</p>
+        <p className="hello">Hi, I’m Lase.</p>
         <h1 className="artwork">
           <span className="sr-only">Oluwaseun.</span>
           <Lettering />

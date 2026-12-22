@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844" role="img" aria-labelledby="name desc" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#363330" stroke-linejoin="round" stroke-linecap="round">
-<title id="name">Nexus App · Welcome</title>
+<title id="name">Nexux App · Welcome</title>
 <desc id="desc">A full-screen room image behind the brand and welcome message. Skip sits in the top corner. Get started and the first of three progress markers sit at the bottom.</desc>
 <defs><clipPath id="screen"><rect x="1" y="1" width="388" height="842" rx="34"/></clipPath></defs>
 <g clip-path="url(#screen)">
@@ -25,7 +25,7 @@
 </g>
 <g id="identity" transform="translate(0 0)">
 <path d="M201 149l-16 18h9l-4 13 16-19h-9z" stroke="#363330" stroke-width="1" fill="#363330"/>
-<text x="195" y="235" font-size="29" font-weight="700" fill="#363330" text-anchor="middle">Nexus</text>
+<text x="195" y="235" font-size="29" font-weight="700" fill="#363330" text-anchor="middle">Nexux</text>
 </g>
 <g id="welcome-message" transform="translate(0 0)">
 <rect x="46" y="351" width="298" height="223" rx="30" fill="#e9e6e1" stroke="none" stroke-width="1.4"/>

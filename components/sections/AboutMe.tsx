@@ -15,13 +15,13 @@ export default function AboutMe() {
         <div>
           <p className="chapter-label">About me</p>
           <h2>It all started<br/>with a <em>flyer.<Scribble /></em></h2>
-          <p className="body-copy">I’m Oluwaseun Jephthah, but you can call me ImLase. I’m a product designer in Lagos, Nigeria. My first clients needed flyers. These days I help people turn tricky parts of their business into interfaces their customers can use.</p>
+          <p className="body-copy">I’m Oluwaseun Jephthah, but you can call me Lase. I’m a product designer in Lagos, Nigeria. My first clients needed flyers. These days I help people turn tricky parts of their business into interfaces their customers can use.</p>
           <Link href="/about" className="inline-link">More about me <Arrow /></Link>
         </div>
         <div className="keepsakes">
           <figure className="snapshot paper">
-            <Image src="/images/portrait.jpg" width="340" height="453" alt="ImLase, wearing a green polo shirt and a cap" />
-            <figcaption>ImLase</figcaption>
+            <Image src="/images/portrait.jpg" width="340" height="453" alt="Lase, wearing a green polo shirt and a cap" />
+            <figcaption>Lase</figcaption>
           </figure>
           <div className="note paper taped">
             <p>So far…</p>
