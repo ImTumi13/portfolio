@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Arrow } from "./Marks";
 import type { Project } from "@/data/projects";
 import Footer from "./sections/Footer";
+import Veebeez from "./Veebeez";
 import "./story.css";
 
 function Preview({ src, alt, cover = false }: { src: string; alt: string; cover?: boolean }) {
@@ -24,6 +25,10 @@ function Preview({ src, alt, cover = false }: { src: string; alt: string; cover?
 type Props = { project: Project; previous?: Project; next?: Project };
 
 export default function ProjectCaseStudy({ project, previous, next }: Props) {
+  if (project.slug === "veebeez") {
+    return <Veebeez project={project} next={next} previous={previous} />;
+  }
+
   const [name, detail] = project.title.split(" — ");
   return (
     <>
