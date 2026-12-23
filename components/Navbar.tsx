@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { whatsappUrl } from "@/data/contact";
 import { Arrow, Scribble } from "./Marks";
 
 const sections = ["About", "Journey", "Process", "Work", "Contact"];
@@ -109,7 +110,9 @@ export default function Navbar() {
               </p>
             </div>
           </div>
-          <Link href={home ? "#contact" : "/#contact"} className="button solid header-cta" onClick={() => setOpen(false)}>Let’s talk <Arrow /></Link>
+          <a href={whatsappUrl} target="_blank" rel="noreferrer" className="button solid header-cta" onClick={() => setOpen(false)}>
+            Let’s talk <Arrow />
+          </a>
         </div>
       </div>
     </header>
