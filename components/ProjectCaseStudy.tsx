@@ -1,3 +1,4 @@
+import Flyers from "./Flyers";
 import Image from "next/image";
 import Link from "next/link";
 import { Arrow } from "./Marks";
@@ -29,6 +30,9 @@ function Preview({ src, alt, cover = false }: { src: string; alt: string; cover?
 type Props = { project: Project; previous?: Project; next?: Project };
 
 export default function ProjectCaseStudy({ project, previous, next }: Props) {
+  if (project.slug === "flyers-and-more") {
+    return <Flyers project={project} previous={previous} />;
+  }
   if (project.slug === "veebeez") {
     return <Veebeez project={project} next={next} previous={previous} />;
   }

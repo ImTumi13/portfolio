@@ -1,3 +1,4 @@
+import { collections } from "./flyers";
 import { nexuxMockups } from "./nexux";
 
 export interface ProjectStat {
@@ -350,6 +351,18 @@ export const projects: Project[] = [
       "The front gives the logo centre stage, with a narrow strip for imported used cars, locally used cars and new cars. On the back, the red accent becomes a diagonal divider and a nameplate for the general manager.",
     bullets: [],
     category: "Brand Identity",
+  },
+  {
+    slug: "flyers-and-more",
+    title: "Flyers and More",
+    subtitle: "Cologne Room packaging, banners and logo variations.",
+    eyebrow: "Graphic design",
+    heroImage: collections[0].images[0].src,
+    category: "Graphic design",
+    role: "Graphic designer",
+    client: "", timeline: "", url: "", finalThoughts: "",
+    stats: [], stack: [], links: [], overview: [], appCards: [],
+    features: [], challenges: [], bullets: [],
   },
 ];
 

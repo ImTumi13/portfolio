@@ -19,7 +19,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           <Image src={project.heroImage} alt="" fill sizes="(max-width: 640px) 80vw, 360px"
             style={project.slug === "enny-cars"
               ? { objectFit: "contain", objectPosition: "center", background: "black" }
-              : ["stay-finder", "veebeez"].includes(project.slug)
+              : ["stay-finder", "veebeez", "flyers-and-more"].includes(project.slug)
                 ? { objectFit: "contain", objectPosition: "center", background: "var(--paper)" }
                 : undefined} />
         </div>
