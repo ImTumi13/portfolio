@@ -11,8 +11,29 @@ export default function Navbar() {
   const home = usePathname() === "/";
   const [active, setActive] = useState("");
   const [open, setOpen] = useState(false);
+  const [cvOpen, setCvOpen] = useState(false);
+  const cvButton = useRef<HTMLButtonElement>(null);
+  const cvDropdown = useRef<HTMLDivElement>(null);
   const [scrolled, setScrolled] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!cvOpen) return;
+    function closeOutside(event: Event) {
+      if (!cvDropdown.current?.contains(event.target as Node)) setCvOpen(false);
+    }
+    document.addEventListener("pointerdown", closeOutside);
+    document.addEventListener("focusin", closeOutside);
+    return () => {
+      document.removeEventListener("pointerdown", closeOutside);
+      document.removeEventListener("focusin", closeOutside);
+    };
+  }, [cvOpen]);
+
+  function closeCV() {
+    setCvOpen(false);
+    cvButton.current?.focus();
+  }
 
   useEffect(() => {
     setOpen(false);
@@ -38,7 +59,9 @@ export default function Navbar() {
   return (
     <header className={`masthead ${scrolled || open ? "raised" : ""}`}
       onKeyDown={e => {
-        if (e.key === "Escape" && open) {
+        if (e.key !== "Escape") return;
+        if (cvOpen) closeCV();
+        else if (open) {
           setOpen(false);
           menuButton.current?.focus();
         }
@@ -58,7 +81,27 @@ export default function Navbar() {
             ))}
           </nav>
         </> : <Link className="back-link" href="/#work"><Arrow direction="left" /> All work</Link>}
-        <Link href={home ? "#contact" : "/#contact"} className="button solid header-cta" onClick={() => setOpen(false)}>Let’s talk <Arrow /></Link>
+        <div className="header-actions">
+          <div className="cv-dropdown" ref={cvDropdown}>
+            <button type="button" className="button hollow cv-trigger" ref={cvButton}
+              aria-expanded={cvOpen} aria-controls="cv-links"
+              onClick={() => { setOpen(false); setCvOpen(!cvOpen); }}>
+              CV
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none">
+                <path d="m3 6 5 5 5-5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </button>
+            <div id="cv-links" className="cv-links" hidden={!cvOpen}>
+              <a href="/Oluwaseun_Jephthah_CV.pdf" target="_blank" rel="noopener noreferrer" onClick={closeCV}>
+                View CV<span className="sr-only"> (PDF, opens in a new tab)</span><Arrow />
+              </a>
+              <a href="/Oluwaseun_Jephthah_CV.docx" download onClick={closeCV}>
+                Download CV<span className="sr-only"> (Word document)</span><Arrow direction="down" />
+              </a>
+            </div>
+          </div>
+          <Link href={home ? "#contact" : "/#contact"} className="button solid header-cta" onClick={() => setOpen(false)}>Let’s talk <Arrow /></Link>
+        </div>
       </div>
     </header>
   );
