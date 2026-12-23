@@ -112,3 +112,4 @@
   .invitation { padding-bottom: 27px; }
   .name { padding-block: 19px 12px; }
 }
+.profiles { display: grid; gap: 12px; }

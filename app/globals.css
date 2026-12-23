@@ -295,7 +295,43 @@ li:nth-child(even) .circled { transform: rotate(7deg); border-radius: 57% 48% 55
 .contact .chapter-label { justify-content: center; }
 .contact .chapter-label::after { content: ""; width: 30px; height: 1.5px; background: var(--ink); }
 .contact h2 { font-size: clamp(62px,7.6vw,135px); }
-.contact .button { margin-block: 38px 24px; }
+.letter {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 22px 28px;
+  align-items: center;
+  width: min(100%,680px);
+  margin: 42px auto 34px;
+  padding: clamp(22px,4vw,54px);
+  text-align: left;
+}
+.letter p, .letter .message { grid-column: 1/-1; }
+.letter p { font: 700 36px/1 var(--hand); }
+.letter label { min-width: 0; font-weight: 600; font-size: 15px; }
+.letter :is(input,select,textarea) {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin-top: 6px;
+  padding: 8px 0;
+  color: var(--ink);
+  background: transparent;
+  border-bottom: 1px solid var(--muted);
+  border-radius: 0;
+  font: 400 16px/1.5 "DM Sans Variable", sans-serif;
+}
+.letter textarea { resize: vertical; }
+.letter small { color: var(--muted); line-height: 1.5; }
+.letter .button { justify-self: end; }
+.letter .seal { right: -18px; top: -18px; width: 68px; font-size: 42px; pointer-events: none; }
+.sign-off ul { display: flex; justify-content: center; flex-wrap: wrap; gap: 16px; }
+.email-line a { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 620px) {
+  .letter { grid-template-columns: minmax(0,1fr); gap: 16px; }
+  .letter .button { justify-self: center; }
+  .letter .seal { right: -8px; width: 54px; }
+}
 .sign-off, .email-line { display: flex; justify-content: center; align-items: center; }
 .sign-off { gap: 22px; font-size: 15px; }
 .email-line { gap: 4px; position: relative; }

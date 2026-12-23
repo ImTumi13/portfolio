@@ -48,7 +48,7 @@ export default function AboutPage() {
             </section>
             <section>
               <h2>Beyond the screen</h2>
-              <p>Before UI and UX, I was a nail tech. I used to fit intricate designs onto a fingernail, so I’ve had plenty of practice paying attention to small details.</p>
+              <p>I started working as a nail technician before I got into UI and UX. Fitting intricate designs onto a fingernail taught me to pay attention to small details.</p>
               <p>Outside work, I’m usually watching anime or listening to music. One Piece is my all-time favourite. As for music, I’ll listen to pretty much any genre.</p>
             </section>
             <Testimonials />

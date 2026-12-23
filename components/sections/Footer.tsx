@@ -1,9 +1,10 @@
+import { email, socials } from "@/data/contact";
 import Link from "next/link";
 import { Arrow, Star } from "../Marks";
 import styles from "./Footer.module.css";
 
 const sections = ["About", "Journey", "Process", "Work", "Contact"];
-const mailto = "mailto:tumininu1305@gmail.com";
+const mailto = `mailto:${email}`;
 
 export default function Footer({ home = false }: { home?: boolean }) {
   return (
@@ -19,12 +20,14 @@ export default function Footer({ home = false }: { home?: boolean }) {
 
         <div className={styles.directory}>
           <div>
-            <a className={styles.email} href={mailto}>tumininu1305@gmail.com</a>
+            <a className={styles.email} href={mailto}>{email}</a>
             <p>Product designer in Lagos, Nigeria</p>
           </div>
-          <a className={styles.social} href="https://github.com/ImTumi13" target="_blank" rel="noreferrer">
-            GitHub <Arrow />
-          </a>
+          <ul className={styles.profiles}>
+            {socials.map(({ name, href }) => (
+              <li key={name}><a className={styles.social} href={href} target="_blank" rel="noreferrer">{name} <Arrow /></a></li>
+            ))}
+          </ul>
           <nav aria-label="Footer">
             <Link href={home ? "#main" : "/"}>Home</Link>
             {sections.map(section => (
