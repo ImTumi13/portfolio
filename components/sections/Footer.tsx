@@ -21,7 +21,7 @@ export default function Footer({ home = false }: { home?: boolean }) {
         <div className={styles.directory}>
           <div>
             <a className={styles.email} href={mailto}>{email}</a>
-            <p>Product designer in Lagos, Nigeria</p>
+            <p>Product Designer</p>
           </div>
           <ul className={styles.profiles}>
             {socials.map(({ name, href }) => (
