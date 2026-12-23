@@ -20,7 +20,7 @@ export default function AboutMe() {
         </div>
         <div className="keepsakes">
           <figure className="snapshot paper">
-            <Image src="/images/portrait.jpg" width="340" height="453" alt="Lase, wearing a green polo shirt and a cap" />
+            <Image src="/images/lase-about.jpg" width={600} height={800} alt="Lase taking a mirror selfie in a black cap, cream polo and jeans" />
             <figcaption>Lase</figcaption>
           </figure>
           <div className="note paper taped">
