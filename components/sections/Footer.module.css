@@ -23,7 +23,7 @@
   height: min(100%, 85vw);
   pointer-events: none;
   background:
-    linear-gradient(rgb(32 18 14 / 85%) 36%, rgb(72 54 48 / 85%)),
+    linear-gradient(rgb(32 18 14 / 90%) 36%, rgb(72 54 48 / 90%)),
     url("/images/footer-banner.jpg") center top / cover no-repeat;
   mask-image: linear-gradient(black 60%, transparent);
 }
