@@ -15,16 +15,17 @@ export default function Flyers({ project, previous }: { project: Project; previo
           <h1>{project.title}</h1>
           <Link href="/#contact" className="inline-link">Discuss a project <Arrow /></Link>
         </header>
-        {collections.map(({ title, layout, images }) => (
+        {collections.map(({ title, layout, images }, groupIndex) => (
           <section key={title} className={styles.collection}>
             <h2>{title}</h2>
             <div className={styles[layout]}>
-              {images.map(({ src, width, height, alt, caption }) => (
+              {images.map(({ src, width, height, alt, caption }, index) => (
                 <figure key={src}>
                   <div className={`paper ${styles.print}`}>
                     <Image src={src} width={width} height={height} alt={alt}
-                      loading={layout === "feature" ? "eager" : "lazy"}
+                      loading={groupIndex === 0 && index === 0 ? "eager" : "lazy"}
                       sizes={layout === "feature" ? "(max-width: 1300px) 86vw, 1100px"
+                        : layout === "screens" ? "(max-width: 720px) 85vw, 340px"
                         : layout === "logos" ? "(max-width: 720px) 43vw, 340px"
                         : "(max-width: 720px) 90vw, 540px"} />
                   </div>

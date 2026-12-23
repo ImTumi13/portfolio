@@ -1,0 +1,117 @@
+[
+  {
+    "title": "Bravery Is Beautiful",
+    "layout": "pair",
+    "images": [
+      {
+        "src": "/images/flyers/bravery-poster.webp",
+        "width": 1080,
+        "height": 1350,
+        "caption": "Stacked letters spell BRAVE across the portrait, leaving the left margin open for the headline.",
+        "alt": "A smiling woman with glasses and curly hair appears beside the vertical words “Bravery Is Beautiful” and the date 01 April 2026."
+      },
+      {
+        "src": "/images/flyers/bravery-framed.webp",
+        "width": 1824,
+        "height": 1368,
+        "caption": "A framed mockup shows how the Bravery Is Beautiful poster sits in a room.",
+        "alt": "A black frame hangs on a pale wall above a wooden table and potted plant. The print pairs a smiling portrait with vertical type."
+      }
+    ]
+  },
+  {
+    "title": "Property search",
+    "layout": "screens",
+    "images": [
+      {
+        "src": "/images/flyers/property-home.webp",
+        "width": 942,
+        "height": 2048,
+        "caption": "The home screen pairs property search with shortcuts to five categories.",
+        "alt": "A greeting for David Ebuka appears above a search field, property categories, a free listing offer and a row of top picks."
+      },
+      {
+        "src": "/images/flyers/property-home-alt.webp",
+        "width": 942,
+        "height": 2048,
+        "caption": "An alternate home screen highlights the option to list a property for free.",
+        "alt": "A greeting for James Jacob appears above category icons, a blue Add Your Property banner, rent and buy tabs and a map shortcut."
+      },
+      {
+        "src": "/images/flyers/discover.webp",
+        "width": 402,
+        "height": 892,
+        "caption": "The first search result shows the rent, location and room count at a glance.",
+        "alt": "Rent and property filters sit above a four-bedroom terrace in Lekki Phase 1 with a pool photo and annual rent of ₦8.5 million."
+      },
+      {
+        "src": "/images/flyers/discover-full.webp",
+        "width": 402,
+        "height": 1756,
+        "caption": "The full results list compares two homes and an industrial warehouse.",
+        "alt": "Three rental cards show a terrace in Lekki, an apartment in Maitama and a warehouse in Ikeja, each with a photo, location and yearly price."
+      },
+      {
+        "src": "/images/flyers/property-details.webp",
+        "width": 520,
+        "height": 2048,
+        "caption": "The listing brings amenities, agent contact and a viewing request together.",
+        "alt": "A bedroom photo leads into a Lekki Phase 1 apartment description, amenities, agent card and map. The bottom bar shows ₦7 million yearly rent and Schedule a Viewing."
+      },
+      {
+        "src": "/images/flyers/renter-profile.webp",
+        "width": 662,
+        "height": 2048,
+        "caption": "A renter’s profile puts saved homes, viewings and active listings in one place.",
+        "alt": "A verified renter badge sits above counts for eight favourites, five viewings and three active listings, followed by account, preference and support menus."
+      }
+    ]
+  },
+  {
+    "title": "Property conversations",
+    "layout": "screens",
+    "images": [
+      {
+        "src": "/images/flyers/inbox-mockup.webp",
+        "width": 1310,
+        "height": 1863,
+        "caption": "A handheld mockup shows the property inbox at phone scale.",
+        "alt": "A hand holds a phone with three online contacts above a list of property conversations. Chats is selected in the bottom bar."
+      },
+      {
+        "src": "/images/flyers/inbox.webp",
+        "width": 942,
+        "height": 2048,
+        "caption": "Property labels connect each conversation to the listing it’s about.",
+        "alt": "A search field and three online contacts sit above five message previews with timestamps and blue unread counts."
+      },
+      {
+        "src": "/images/flyers/property-chat.webp",
+        "width": 942,
+        "height": 2048,
+        "caption": "A rental conversation moves from payment terms to confirming a viewing.",
+        "alt": "Blue and grey messages discuss a flat in Surulere. A voice note appears in the thread, with phone and video controls above."
+      }
+    ]
+  },
+  {
+    "title": "Volunteer sign-up",
+    "layout": "pair",
+    "images": [
+      {
+        "src": "/images/flyers/cleanup-tablet.webp",
+        "width": 1567,
+        "height": 1571,
+        "caption": "The tablet layout places the Elegushi Beach cleanup invitation beside the volunteer sign-up form.",
+        "alt": "A landscape tablet shows volunteers working outdoors on the left and a registration form with a Google sign-up option on the right."
+      },
+      {
+        "src": "/images/flyers/cleanup-mobile.webp",
+        "width": 1248,
+        "height": 1985,
+        "caption": "On mobile, the volunteer form uses a single column with email and Google sign-up options.",
+        "alt": "A phone on a wooden ledge shows name, email and masked password fields above Sign Up, Continue with Google and a sign-in link."
+      }
+    ]
+  }
+]

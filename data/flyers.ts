@@ -1,3 +1,12 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import additions from "./flyers-additions.json";
+
+// Publish each group only once all of its original designs are available.
+const ready = additions.filter(({ images }) =>
+  images.every(({ src }) => existsSync(join(process.cwd(), "public", src)))
+);
+
 const variations = [
   ["burgundy", "White on burgundy"],
   ["burgundy-on-white", "Burgundy on white"],
@@ -8,6 +17,7 @@ const variations = [
 ];
 
 export const collections = [
+  ...ready,
   {
     title: "Cologne Room",
     layout: "feature",
