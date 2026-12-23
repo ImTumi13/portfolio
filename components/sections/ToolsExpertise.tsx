@@ -5,6 +5,8 @@ const tools = [
   ["Miro", "Planning"],
   ["Framer", "Websites"],
   ["Canva", "Graphics"],
+  ["Affinity", "Graphic design"],
+  ["CapCut", "Video editing"],
 ];
 
 export default function ToolsExpertise() {
