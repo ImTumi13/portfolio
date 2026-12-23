@@ -1,6 +1,8 @@
 # Product design by Oluwaseun (Lase)
 
-A Next.js portfolio with a handwritten introduction, a scroll-driven fountain pen, a drawing surface, and six product and brand design case studies. Built with the App Router, React, TypeScript, CSS and SVG.
+**[View the live portfolio](https://lase-design-portfolio.tumi-ninu-0705.chatgpt.site)** · [Browse Flyers and More](https://lase-design-portfolio.tumi-ninu-0705.chatgpt.site/projects/flyers-and-more/)
+
+A Next.js portfolio with a handwritten introduction, a scroll-driven fountain pen, a drawing surface, six product and brand design case studies, and a scrolling graphic design gallery. Built with the App Router, React, TypeScript, CSS and SVG.
 
 ## Local development
 
