@@ -16,7 +16,18 @@
   font-size: clamp(15px, 1.1vw, 17px);
   --rule: 1px solid #FAF7F34d;
 }
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  height: min(100%, 85vw);
+  pointer-events: none;
+  background:
+    linear-gradient(to bottom, rgb(32 18 14 / 58%), rgb(32 18 14 / 72%) 36%, var(--ink)),
+    url("/images/footer-banner.jpg") center top / cover no-repeat;
+}
 .inner {
+  position: relative;
   width: min(80%, 1160px);
   margin-inline: auto;
   container-type: inline-size;
