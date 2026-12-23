@@ -38,6 +38,8 @@ export default function Flyers({ project, previous }: { project: Project; previo
                         loading={groupIndex === 0 && index === 0 ? "eager" : "lazy"}
                         sizes={layout === "feature" ? "(max-width: 1300px) 86vw, 1100px"
                           : layout === "poster" || layout === "signup" ? "(max-width: 1150px) 85vw, 680px"
+                        : layout === "identity" && index > 0 ? "(max-width: 900px) 43vw, 260px"
+                        : layout === "identity" ? "(max-width: 900px) 86vw, 540px"
                           : layout === "screens" ? "(max-width: 720px) 85vw, 340px"
                           : layout === "logos" ? "(max-width: 720px) 43vw, 340px"
                           : "(max-width: 720px) 90vw, 540px"} />

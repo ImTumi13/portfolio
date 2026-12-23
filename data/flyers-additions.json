@@ -21,6 +21,48 @@
     "jump": "Posters"
   },
   {
+    "title": "Nails by Dami",
+    "layout": "identity",
+    "images": [
+      {
+        "src": "/images/flyers/nails-by-dami-december.webp",
+        "width": 1440,
+        "height": 1800,
+        "caption": "A December flyer invites Nails by Dami clients to book ahead for the holidays.",
+        "alt": "A Santa hat sits on the red December headline below the Nails by Dami logo. A brass bell, evergreen branches and a decorated tree frame the invitation."
+      },
+      {
+        "src": "/images/flyers/nails-by-dami-beige.webp",
+        "width": 960,
+        "height": 960,
+        "caption": "Brown lettering on beige brings out the spacing around the monogram.",
+        "alt": "The initials NBD sit between two brown dots, with “Nails by dami” above and “Beauty in detail” below in a circle."
+      },
+      {
+        "src": "/images/flyers/nails-by-dami-brown.webp",
+        "width": 960,
+        "height": 960,
+        "caption": "The reversed logo uses light lettering against a warm brown background.",
+        "alt": "Cream NBD initials sit inside two arcs of text reading “Nails by dami” and “Beauty in detail” on brown."
+      },
+      {
+        "src": "/images/flyers/nails-by-dami-green.webp",
+        "width": 960,
+        "height": 960,
+        "caption": "A fine circular border frames the white logo on deep green.",
+        "alt": "White lettering curves around the NBD monogram inside a thin white ring on a dark green square."
+      },
+      {
+        "src": "/images/flyers/nails-by-dami-white.webp",
+        "width": 960,
+        "height": 960,
+        "caption": "The black and white version keeps the outline and paired dots.",
+        "alt": "Black NBD initials, the brand name and the “Beauty in detail” tagline sit inside a black circle on white."
+      }
+    ],
+    "jump": "Nails by Dami"
+  },
+  {
     "title": "Veebeez recruitment",
     "layout": "feature",
     "images": [

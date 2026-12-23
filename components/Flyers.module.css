@@ -62,3 +62,16 @@
   .food figure:nth-child(2) { grid-area: 1 / 2 / 3 / 3; }
   .pair figure:last-child:nth-child(odd) { grid-column: 1 / -1; width: 48%; justify-self: center; }
 }
+
+.identity {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  align-items: start;
+  gap: 24px 3%;
+}
+.identity figure:first-child { grid-row: span 2; }
+
+@media (max-width: 900px) {
+  .identity { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .identity figure:first-child { grid-area: auto / 1 / auto / -1; }
+}
