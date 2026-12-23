@@ -223,13 +223,12 @@ export const projects: Project[] = [
   },
   {
     slug: "estately",
-    title: "Estately — Real Estate Marketplace",
+    title: "Estately — Real Estate Platform",
     client: "",
     eyebrow: "CASE STUDY",
-    subtitle:
-      "A marketplace for finding a home to rent or buy.",
-    heroImage: "/images/estately.svg",
-    url: "",
+    subtitle: "A marketplace for finding a home to rent or buy.",
+    heroImage: "/images/estately/home.jpg",
+    url: "https://estately-app.base44.app/",
     stats: [
       { value: "6 weeks", label: "Timeline" },
       { value: "2026", label: "Year" },
@@ -237,20 +236,19 @@ export const projects: Project[] = [
       { value: "App", label: "Category" },
     ],
     timeline: "6 weeks · 2026",
-    role: "Solo Product Designer — end-to-end UX from research to handoff.",
-    stack: [], // TODO: add the tools and technologies used.
-    links: [], // TODO: add outbound project links.
+    role: "Product Designer & Builder",
+    stack: ["Base44"],
+    links: [],
     overview: [
-      "I built the Estately prototype in Base44. Renters and buyers can filter listings, save properties, check pricing and safety information, and message an agent from the same dashboard.",
+      "I designed and built Estately to make finding a property simpler, whether you're buying, renting, or exploring your options.",
+      "Using Base44, I brought the design to life with intuitive property search, advanced filters, featured listings, and category-based browsing.",
+      "Each property card highlights essential details such as price, location, bedrooms, and floor area, making it easier to compare options at a glance.",
     ],
-    appCards: [], // TODO: add supporting screen cards.
-    features: [], // TODO: add feature case studies and screenshots.
-    challenges: [
-      "Real estate platforms tend to bury useful info behind tabs and dense filter panels. Buyers and renters were bouncing because they couldn't compare properties side by side or trust the listing details.",
-    ],
-    finalThoughts:
-      "Shipped a working prototype that walks users from discovery → saved → agent contact in 4 taps. Stakeholders were able to demo the full flow end-to-end without external explanation.",
-    bullets: [], // TODO: add final takeaways.
+    appCards: [],
+    features: [],
+    challenges: [],
+    finalThoughts: "The design focuses on clarity, visual hierarchy, and helping users move confidently from discovery to decision.",
+    bullets: [],
     category: "App Design",
   },
   {
