@@ -15,7 +15,7 @@ export default function Contact() {
       "Dear Lase,",
       "",
       fields.get("message"),
-      fields.get("date") && `Preferred date: ${fields.get("date")}`,
+      fields.get("date") && `Target deadline: ${fields.get("date")}`,
       "",
       fields.get("name"),
       `Reply to: ${fields.get("email")}`,
@@ -35,24 +35,23 @@ export default function Contact() {
   return (
     <section className="chapter contact" id="contact">
       <p className="chapter-label">Contact</p>
-      <h2>Let’s <em>talk.</em></h2>
-      <form className="letter paper" onSubmit={prepareEmail} aria-label="Email enquiry">
+      <h2>Let’s talk <em>design.</em></h2>
+      <form className="letter paper" onSubmit={prepareEmail} aria-label="Design enquiry">
         <p>Dear Lase,</p>
         <label>My name<input name="name" autoComplete="name" maxLength={80} required /></label>
         <label>My email<input name="email" type="email" autoComplete="email" required /></label>
         <label>I’m interested in
           <select name="service" required defaultValue="">
             <option disabled value="">Choose a service</option>
-            <option>Nail enquiry</option>
             <option>App design</option>
             <option>Website design</option>
             <option>Brand identity</option>
             <option>Dashboard design</option>
-            <option>Something else</option>
+            <option>Other design project</option>
           </select>
         </label>
-        <label>Preferred date (optional)<input name="date" type="date" /></label>
-        <label className="message">My message<textarea name="message" rows={3} maxLength={750} required /></label>
+        <label>Target deadline (optional)<input name="date" type="date" /></label>
+        <label className="message">Project details<textarea name="message" rows={3} maxLength={750} required /></label>
         <small>Review and send the draft in your email app. You can also email me directly below.</small>
         <button className="button solid" type="submit">Open email draft <Arrow /></button>
         <div className="seal" aria-hidden="true">L</div>
