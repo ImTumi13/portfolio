@@ -1,84 +1,52 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 
-interface RevealProps {
-  children: ReactNode;
-  /** Delay (ms) before animation starts once visible */
-  delay?: number;
-  /** Vertical offset (px) the element starts from */
-  y?: number;
-  /** How much of the element must be in view (0-1) before triggering */
-  threshold?: number;
-  /** Tailwind/className passthrough */
-  className?: string;
-  /** Render as a different element (defaults to div) */
-  as?: keyof React.JSX.IntrinsicElements;
-}
+type RevealProps = { children: ReactNode; className: string };
 
-/**
- * Wraps children and fades + slides them in the first time they enter the viewport.
- * Uses IntersectionObserver, so it costs nothing for off-screen content.
- * Respects prefers-reduced-motion.
- */
-export default function Reveal({
-  children,
-  delay = 0,
-  y = 16,
-  threshold = 0.15,
-  className = "",
-  as: Tag = "div",
-}: RevealProps) {
-  const ref = useRef<HTMLElement | null>(null);
-  const [shown, setShown] = useState(false);
+// Observe the existing artwork in place so the pen, sticky timeline and
+// rotated cards keep their original layout. Content is visible without JS.
+export default function Reveal({ children, className }: RevealProps) {
+  const notebook = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
+    const root = notebook.current;
+    if (!root || !("IntersectionObserver" in window)) return;
 
-    // Respect reduced motion: just show it.
-    const reduced =
-      typeof window !== "undefined" &&
-      window.matchMedia &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduced) {
-      setShown(true);
-      return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const targets = root.querySelectorAll(".chapter h2 .scribble, .keepsakes, .project-card");
+    const pending = new Set(targets);
+    let initial = true;
+    const observer = new IntersectionObserver(entries => {
+      for (const { target, isIntersecting } of entries) {
+        if (!isIntersecting) continue;
+        observer.unobserve(target);
+        pending.delete(target);
+        // Leave restored scroll positions and keyboard jumps undisturbed.
+        if (!initial && !reduced.matches && !target.matches(":focus-within")) {
+          target.setAttribute("data-revealed", "");
+        }
+      }
+      initial = false;
+    });
+
+    function syncMotion() {
+      if (reduced.matches) {
+        observer.disconnect();
+        targets.forEach(target => target.removeAttribute("data-revealed"));
+      } else {
+        initial = true;
+        pending.forEach(target => observer.observe(target));
+      }
     }
 
-    if (!("IntersectionObserver" in window)) {
-      setShown(true);
-      return;
-    }
+    syncMotion();
+    reduced.addEventListener("change", syncMotion);
+    return () => {
+      observer.disconnect();
+      reduced.removeEventListener("change", syncMotion);
+    };
+  }, []);
 
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            window.setTimeout(() => setShown(true), delay);
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold, rootMargin: "0px 0px -40px 0px" }
-    );
-
-    io.observe(el);
-    return () => io.disconnect();
-  }, [delay, threshold]);
-
-  const Component = Tag as React.ElementType;
-
-  return (
-    <Component
-      ref={ref as React.Ref<HTMLElement>}
-      className={`reveal ${shown ? "is-visible" : ""} ${className}`.trim()}
-      style={{
-        // CSS vars consumed by globals.css
-        ["--reveal-y" as string]: `${y}px`,
-      }}
-    >
-      {children}
-    </Component>
-  );
+  return <div ref={notebook} className={className}>{children}</div>;
 }

@@ -76,7 +76,8 @@
   transition: color .3s, background .3s;
 }
 .timeline li[data-reached="true"] .number { color: var(--paper); background: var(--ink); }
-.timeline li:not(:last-child)::before {
+.timeline li:not(:last-child)::before,
+.timeline li:not(:last-child)::after {
   content: "";
   position: absolute;
   top: var(--size);
@@ -85,7 +86,13 @@
   width: 1.5px;
   background: var(--line);
 }
-.timeline li:has(+ li[data-reached="true"])::before { background: var(--ink); }
+.timeline li:not(:last-child)::after {
+  background: var(--ink);
+  transform-origin: top;
+  transform: scaleY(0);
+  transition: transform .35s var(--ease-out);
+}
+.timeline li:has(+ li[data-reached="true"])::after { transform: scaleY(1); }
 
 @media (max-width: 760px), (max-height: 600px) {
   .layout { display: block; }

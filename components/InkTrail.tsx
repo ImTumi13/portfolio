@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-
-type Point = { x: number; y: number };
+import { pagePath, type Point } from "./inkPath";
 
 function measureStroke(path: SVGPathElement, origin: DOMRect) {
   const matrix = path.closest("g")!.getScreenCTM()!;
@@ -16,33 +15,6 @@ function measureStroke(path: SVGPathElement, origin: DOMRect) {
   };
 }
 
-// Place curls in the margins beside each new chapter. Measuring the real
-// content keeps the line in place as fonts load and project cards reflow.
-function pagePath(start: Point, page: DOMRect, chapters: DOMRect[], end: DOMRect) {
-  const w = page.width;
-  const narrow = w < 800;
-  const margin = narrow ? w - 16 : chapters[0].left - page.left - Math.min(76, w * .065);
-  const levels = chapters.map(c => c.top - page.top);
-  const bend = levels[0] - 98;
-  const right = narrow ? margin : w - margin;
-  const sign = narrow ? -1 : 1;
-  const loop = narrow ? 14 : 34;
-  const startX = Math.min(right, start.x + w * .07);
-  let d = `M${start.x},${start.y} C${startX},${start.y - 20} ${right},${start.y + 20} ${right},${start.y + 100}`;
-  if (!narrow) {
-    d += ` C${right},${bend + 124} ${margin},${bend - 106} ${margin},${levels[0] - 58}`;
-  }
-  for (const y of levels) {
-    d += ` Q${margin - 7 * sign},${y - 9} ${margin + loop * .7 * sign},${y + 2}
-      c${loop * sign},8 ${loop * sign},-14 0,-4
-      q${-loop * .86 * sign},9 ${-loop * .7 * sign},55`;
-  }
-  const y = end.bottom - page.top + (narrow ? 96 : 65);
-  const x = w / 2 + (narrow ? -1 : 1) * Math.min(245, w * .29);
-  return d + ` Q${margin},${y - 55} ${margin + sign * w * .09},${y - 27}
-    T${x},${y}`;
-}
-
 const clamp = (n: number) => Math.max(0, Math.min(n, 1));
 
 export default function InkTrail() {
@@ -54,11 +26,18 @@ export default function InkTrail() {
     const pen = nib.current!;
     const book = pen.parentElement!;
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
+    const wave = book.querySelector<SVGSVGElement>(".ink-wave")!;
+    const drips = book.querySelector<SVGSVGElement>(".ink-drips")!;
+    const splash = book.querySelector<HTMLElement>(".ink-splash")!;
+    const gradient = book.querySelector("linearGradient#trail-colors")!;
     const title = book.querySelector<SVGSVGElement>(".lettering")!;
     const paths = Array.from(title.querySelectorAll<SVGPathElement>("[data-stroke]"));
     let strokes: ReturnType<typeof measureStroke>[];
     let total: number, length: number, penSize: number, maxScroll: number;
     let heights: number[] = [];
+    let entry: number, exit: number, chapterLeft: number;
+    let written = 0;
+    let lastFrame = 0;
     let frame = 0;
     let writing = !motion.matches && window.scrollY === 0 && !location.hash;
     let start = performance.now();
@@ -70,35 +49,69 @@ export default function InkTrail() {
       pen.style.visibility = "visible";
     }
 
+    function splatter() {
+      // The drops rise, fan out and fall back into the wave.
+      Array.from(splash.children).forEach((drop, i) => {
+        const spread = Math.min(95, innerWidth * .062);
+        const x = (i - (innerWidth < 800 ? 2 : 5)) * spread / 5;
+        const y = -spread * (.45 + (i * 37) % 68 / 100);
+        drop.animate([
+          { transform: "translate(0,0) scale(.4)", opacity: 0, easing: "ease-out" },
+          { transform: `translate(${x * .65}px,${y}px)`, opacity: 1, offset: .45, easing: "ease-in" },
+          { transform: `translate(${x}px,8px) scale(.6)`, opacity: 0 },
+        ], { duration: 680 + (i * 91) % 300 });
+      });
+    }
+
     function measure() {
       const origin = book.getBoundingClientRect();
       strokes = paths.map(path => measureStroke(path, origin));
       total = strokes.reduce((sum, stroke) => sum + stroke.length, 0);
       const last = strokes[strokes.length - 1];
-      const chapters = Array.from(book.querySelectorAll<HTMLElement>(".chapter-label"), el => el.getBoundingClientRect());
-      const end = book.querySelector(".sign-off")!.getBoundingClientRect();
-      trail.setAttribute("d", pagePath(last.point(last.length), origin, chapters, end));
+      const route = pagePath(book, last.point(last.length), origin);
+      entry = route.entry;
+      exit = route.exit;
+      chapterLeft = route.chapterLeft;
+      trail.setAttribute("d", route.d);
+      gradient.setAttribute("y1", String(entry - 8));
+      gradient.setAttribute("y2", String(exit + 4));
+      splash.style.left = `${route.left}px`;
+      splash.style.top = `${route.splashTop}px`;
       length = trail.getTotalLength();
-      // Build a monotonic scroll map once per layout, with a minimum
-      // increment for the horizontal loops and the sweep under the title.
-      heights = [];
+
+      // Give horizontal strokes some scroll travel on either side of their
+      // actual height. Both passes stay monotonic, even around a tight curl.
       const samples = Math.ceil(length / 18);
-      for (let i = 0; i <= samples; i++) {
-        const y = trail.getPointAtLength(i * length / samples).y;
-        heights.push(i ? Math.max(y, heights[i - 1] + 3) : y);
+      const step = Math.min(3, 4 * innerHeight / origin.width);
+      const ys = Array.from({ length: samples + 1 }, (_, i) => trail.getPointAtLength(i * length / samples).y);
+      heights = [...ys];
+      for (let i = 1; i <= samples; i++) heights[i] = Math.max(ys[i], heights[i - 1] + step);
+      for (let i = samples - 1; i >= 0; i--) {
+        ys[i] = Math.min(ys[i], ys[i + 1] - step);
+        heights[i] = (heights[i] + ys[i]) / 2;
       }
       trail.style.strokeDasharray = String(length);
       penSize = pen.offsetHeight;
       maxScroll = Math.max(1, book.offsetHeight - innerHeight);
-      render();
+      render(true);
     }
 
-    function render() {
+    function render(snap = false) {
       cancelAnimationFrame(frame);
-      const elapsed = performance.now() - start;
+      frame = 0;
+      const now = performance.now();
+      const elapsed = now - start;
+      const dt = Math.min(40, now - lastFrame);
+      lastFrame = now;
       const progress = clamp(elapsed / 2050);
       if (writing && (progress === 1 || scrollY > 1 || motion.matches)) writing = false;
+      const reduce = motion.matches;
+      wave.classList.toggle("flowing", !reduce && entry > scrollY - 70 && entry < scrollY + innerHeight + 70);
+      const growth = clamp((scrollY + innerHeight - exit) / (innerHeight * .68));
+      drips.style.transform = reduce ? "" : `scaleY(${.26 + .74 * growth})`;
       if (writing) {
+        written = 0;
+        pen.classList.remove("in-ink", "over-copy");
         let distance = progress * total;
         for (const stroke of strokes) {
           const { path, length } = stroke;
@@ -110,7 +123,7 @@ export default function InkTrail() {
           distance -= length;
         }
         trail.style.strokeDashoffset = String(length);
-        frame = requestAnimationFrame(render);
+        frame = requestAnimationFrame(() => render());
         return;
       }
       if (!title.hasAttribute("data-signed") || paths[0].hasAttribute("style")) {
@@ -118,24 +131,46 @@ export default function InkTrail() {
         title.setAttribute("data-signed", "");
       }
 
-      const scroll = motion.matches ? 0 : clamp(scrollY / maxScroll);
+      const scroll = reduce ? 0 : clamp(scrollY / maxScroll);
       const end = heights.length - 1;
       const target = heights[0] + (heights[end] - heights[0]) * scroll;
       const i = Math.max(1, heights.findIndex(y => y >= target));
       const portion = (target - heights[i - 1]) / (heights[i] - heights[i - 1]);
-      const written = scroll >= 1 ? length : (i - 1 + portion) * length / end;
+      const destination = scroll >= 1 ? length : (i - 1 + portion) * length / end;
+      // Ease along the path itself so the nib never cuts across a bend.
+      if (snap || reduce || Math.abs(destination - written) < .5) {
+        written = destination;
+      } else {
+        written += (destination - written) * (1 - Math.exp(-dt / 85));
+        frame = requestAnimationFrame(() => render());
+      }
       trail.style.strokeDashoffset = String(length - written);
       const point = trail.getPointAtLength(written);
+      const inside = point.y >= entry && point.y < exit;
+      if (!snap && !reduce && inside !== pen.classList.contains("in-ink")
+          && Math.abs(point.y - entry) < 100 && entry > scrollY && entry < scrollY + innerHeight) {
+        splatter();
+      }
+      pen.classList.toggle("in-ink", inside);
       const t = clamp(written / Math.min(280, innerWidth * .33));
       const small = innerWidth < 800;
       const scale = Math.min(1, (small ? 100 : Math.min(210, innerWidth * .15)) / penSize);
-      move(point, 1 - t * (1 - scale), 37 - t * (small ? 33 : 24));
+      const proximity = clamp(Math.min(point.y - entry + 160, exit + innerHeight - point.y) / 160);
+      const tilt = (small ? 4 : 13) + proximity * (small ? 15 : 18);
+      // A stopped pen should never obscure the words underneath it.
+      const overlaps = point.x + penSize * scale * Math.sin(tilt * Math.PI / 180) > chapterLeft
+        && point.x < innerWidth - chapterLeft;
+      pen.classList.toggle("over-copy", !frame && proximity > 0 && overlaps);
+      move(point, 1 - t * (1 - scale), 37 + t * (tilt - 37));
     }
 
     const requestRender = () => {
-      cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(render);
+      if (!motion.matches && !frame) frame = requestAnimationFrame(() => render());
     };
+    function syncMotion() {
+      splash.getAnimations({ subtree: true }).forEach(animation => animation.cancel());
+      render(true);
+    }
     function replay() {
       if (motion.matches) return;
       window.scrollTo({ top: 0, behavior: "instant" });
@@ -152,12 +187,12 @@ export default function InkTrail() {
     observer.observe(title);
     window.addEventListener("resize", measure);
     window.addEventListener("scroll", requestRender, { passive: true });
-    motion.addEventListener("change", requestRender);
+    motion.addEventListener("change", syncMotion);
     return () => {
       cancelAnimationFrame(frame);
       observer.disconnect();
       replayButton.removeEventListener("click", replay);
-      motion.removeEventListener("change", requestRender);
+      motion.removeEventListener("change", syncMotion);
       window.removeEventListener("resize", measure);
       window.removeEventListener("scroll", requestRender);
     };
@@ -166,7 +201,15 @@ export default function InkTrail() {
   return (
     <>
       <svg aria-hidden="true" className="ink-trail">
-        <path ref={line} fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" />
+        <defs>
+          <linearGradient id="trail-colors" gradientUnits="userSpaceOnUse" x1="0" x2="0">
+            <stop stopColor="currentColor" />
+            <stop offset=".005" stopColor="var(--gold)" />
+            <stop offset=".995" stopColor="var(--gold)" />
+            <stop offset="1" stopColor="currentColor" />
+          </linearGradient>
+        </defs>
+        <path ref={line} fill="none" stroke="url(#trail-colors)" strokeWidth="1.65" strokeLinecap="round" />
       </svg>
       <div ref={nib} className="pen" aria-hidden="true" />
     </>

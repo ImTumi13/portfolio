@@ -1,3 +1,4 @@
+import Reveal from "@/components/Reveal";
 import InkTrail from "@/components/InkTrail";
 import Hero from "@/components/sections/Hero";
 import AboutMe from "@/components/sections/AboutMe";
@@ -11,7 +12,7 @@ import footerStyles from "@/components/sections/Footer.module.css";
 export default function Home() {
   return (
     <>
-      <div className={`notebook ${footerStyles.beforeFooter}`}>
+      <Reveal className={`notebook ${footerStyles.beforeFooter}`}>
         <Hero />
         <AboutMe />
         <HowIWork />
@@ -19,7 +20,7 @@ export default function Home() {
         <ToolsExpertise />
         <Contact />
         <InkTrail />
-      </div>
+      </Reveal>
       <Footer home />
     </>
   );
