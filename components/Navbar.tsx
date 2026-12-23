@@ -11,7 +11,8 @@ export default function Navbar() {
   const home = usePathname() === "/";
   const [active, setActive] = useState("");
   const [open, setOpen] = useState(false);
-  const [cvOpen, setCvOpen] = useState(false);
+  const [cvState, setCvState] = useState<"closed" | "open" | "requested">("closed");
+  const cvOpen = cvState !== "closed";
   const cvButton = useRef<HTMLButtonElement>(null);
   const cvDropdown = useRef<HTMLDivElement>(null);
   const [scrolled, setScrolled] = useState(false);
@@ -20,7 +21,7 @@ export default function Navbar() {
   useEffect(() => {
     if (!cvOpen) return;
     function closeOutside(event: Event) {
-      if (!cvDropdown.current?.contains(event.target as Node)) setCvOpen(false);
+      if (!cvDropdown.current?.contains(event.target as Node)) setCvState("closed");
     }
     document.addEventListener("pointerdown", closeOutside);
     document.addEventListener("focusin", closeOutside);
@@ -31,7 +32,7 @@ export default function Navbar() {
   }, [cvOpen]);
 
   function closeCV() {
-    setCvOpen(false);
+    setCvState("closed");
     cvButton.current?.focus();
   }
 
@@ -85,7 +86,7 @@ export default function Navbar() {
           <div className="cv-dropdown" ref={cvDropdown}>
             <button type="button" className="button hollow cv-trigger" ref={cvButton}
               aria-expanded={cvOpen} aria-controls="cv-links"
-              onClick={() => { setOpen(false); setCvOpen(!cvOpen); }}>
+              onClick={() => { setOpen(false); setCvState(cvOpen ? "closed" : "open"); }}>
               CV
               <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none">
                 <path d="m3 6 5 5 5-5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
@@ -95,9 +96,17 @@ export default function Navbar() {
               <a href="/Oluwaseun_Jephthah_CV.pdf" target="_blank" rel="noopener noreferrer" onClick={closeCV}>
                 View CV<span className="sr-only"> (PDF, opens in a new tab)</span><Arrow />
               </a>
-              <a href="/Oluwaseun_Jephthah_CV.docx" download onClick={closeCV}>
+              <a href="/Oluwaseun_Jephthah_CV.docx" download="Oluwaseun_Jephthah_CV.docx"
+                onClick={() => setCvState("requested")}>
                 Download CV<span className="sr-only"> (Word document)</span><Arrow direction="down" />
               </a>
+              <p role="status" className="cv-status">
+                {cvState === "requested" && <>
+                  Download requested. If it doesn’t start, {window.self !== window.top
+                    ? <><a href="/" target="_blank" rel="noopener noreferrer">open the site in a new tab</a> and try again.</>
+                    : "choose View CV to save a PDF."}
+                </>}
+              </p>
             </div>
           </div>
           <Link href={home ? "#contact" : "/#contact"} className="button solid header-cta" onClick={() => setOpen(false)}>Let’s talk <Arrow /></Link>

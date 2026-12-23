@@ -104,7 +104,7 @@ body::after {
   border-radius: 18px;
   box-shadow: 0 12px 30px #48363020;
 }
-.cv-links a {
+.cv-links > a {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -114,7 +114,16 @@ body::after {
   font-weight: 550;
   border-radius: 11px;
 }
-.cv-links a:is(:hover,:focus-visible) { background: #4836300d; outline-offset: 0; }
+.cv-links > a:is(:hover,:focus-visible) { background: #4836300d; outline-offset: 0; }
+.cv-status:not(:empty) {
+  margin: 4px 6px;
+  padding: 10px 6px 4px;
+  border-top: 1px solid var(--line);
+  white-space: normal;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.cv-status a { font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 .header-cta { background: var(--ink); min-height: 43px; padding-inline: 22px 18px; font-size: 14px; gap: 9px; box-shadow: none; }
 .menu-button { display: none; }
 
