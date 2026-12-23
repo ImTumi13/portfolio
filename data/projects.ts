@@ -81,7 +81,7 @@ export const projects: Project[] = [
     eyebrow: "CASE STUDY",
     subtitle:
       "A beauty shop and the tools behind its orders and inventory.",
-    heroImage: "/images/veebeez-storefront.png",
+    heroImage: "/images/veebeez/landing-desktop.webp",
     url: "https://thevaleriebrand.co",
     stats: [
       { value: "12 weeks", label: "Timeline" },
@@ -252,14 +252,13 @@ export const projects: Project[] = [
     category: "App Design",
   },
   {
-    slug: "havenly",
-    title: "Havenly — Boutique Hotel Discovery",
+    slug: "stay-finder",
+    title: "Stay finder — Hotel discovery and trip planning",
     client: "",
     eyebrow: "CASE STUDY",
-    subtitle:
-      "A boutique hotel guide with a built-in trip planner.",
-    heroImage: "/images/havenly.svg",
-    url: "",
+    subtitle: "Compare hotels, save favourites and plan a trip day by day.",
+    heroImage: "/images/stay-finder/intro.jpg",
+    url: "https://my-stayfinder.base44.app/",
     stats: [
       { value: "5 weeks", label: "Timeline" },
       { value: "2026", label: "Year" },
@@ -267,20 +266,20 @@ export const projects: Project[] = [
       { value: "App", label: "Category" },
     ],
     timeline: "5 weeks · 2026",
-    role: "Solo Product Designer — concept, IA, design system, and high-fidelity flows.",
-    stack: [], // TODO: add the tools and technologies used.
-    links: [], // TODO: add outbound project links.
+    role: "Solo Product Designer",
+    stack: ["Base44"],
+    links: [],
     overview: [
-      "I built Havenly in Base44 to help travellers turn a list of boutique hotels into a trip. They can browse individual stays, save favourites, build an itinerary and keep messages together.",
+      "I designed Stay finder to help travellers turn a shortlist of hotels into a day-by-day trip. I vibe-coded the app with Base44.",
+      "Search by destination or hotel, then sort by price or rating. Each card pairs a photograph with the location, guest rating and nightly rate. Tap the heart to save a stay for later.",
+      "Open a hotel to explore its photos, amenities, location and reviews. Choose check-in and check-out dates to check availability, or contact the hotel with a question.",
+      "Give the trip a name and choose the number of days. Drag saved hotels from Favourites into the day you plan to visit, then save the itinerary to revisit it later.",
     ],
-    appCards: [], // TODO: add supporting screen cards.
-    features: [], // TODO: add feature case studies and screenshots.
-    challenges: [
-      "Hotel listings tend to look alike. Travellers needed a way to get a sense of each hotel’s character before booking.",
-    ],
-    finalThoughts:
-      "Designed 14+ screens with consistent system components, ready for handoff to engineering. The itinerary builder was the standout — testers built trips faster than on any comparator they used.",
-    bullets: [], // TODO: add final takeaways.
+    appCards: [],
+    features: [],
+    challenges: [],
+    finalThoughts: "Start with a destination or browse the featured stays.",
+    bullets: [],
     category: "App Design",
   },
   {

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d" fill="#3d3834" font-family="Arial, sans-serif"><title id="t">Stay finder · Discover</title><desc id="d">A full-width hotel photograph behind the heading, property search and a featured hotel link.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#f3f1ef" stroke="#afa89f"/>
+<rect x="0" y="0" width="960" height="600" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M0 0l960 600M960 0l-960 600" stroke="#bcb6ae" fill="none"/>
+<text x="710" y="238" text-anchor="middle" font-size="22" font-weight="700" fill="#3d3834">Hotel photograph</text>
+<rect x="17" y="262" width="438" height="323" rx="10" fill="#f3f1ef" stroke="none"/>
+<text x="36" y="303" text-anchor="start" font-size="13" font-weight="400" fill="#3d3834">DISCOVER   ·   EXPLORE   ·   STAY</text>
+<text x="36" y="369" text-anchor="start" font-size="52" font-weight="700" fill="#3d3834">Where luxury</text>
+<text x="36" y="430" text-anchor="start" font-size="52" font-weight="700" fill="#3d3834">meets home</text>
+<rect x="36" y="474" width="300" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="36" y="515" width="160" height="36" rx="18" fill="#3d3834" stroke="#3d3834"/>
+<text x="116.0" y="538" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Explore Properties</text>
+<text x="219" y="537" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Featured: Burj Al Arab →</text>
+</svg>

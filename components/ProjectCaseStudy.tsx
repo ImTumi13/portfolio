@@ -5,6 +5,7 @@ import type { Project } from "@/data/projects";
 import Footer from "./sections/Footer";
 import Veebeez from "./Veebeez";
 import Nexux from "./Nexux";
+import StayFinder from "./StayFinder";
 import Estately from "./Estately";
 import EnnyCars from "./EnnyCars";
 import "./story.css";
@@ -33,6 +34,9 @@ export default function ProjectCaseStudy({ project, previous, next }: Props) {
   }
   if (project.slug === "nexux") {
     return <Nexux project={project} previous={previous} next={next} />;
+  }
+  if (project.slug === "stay-finder") {
+    return <StayFinder project={project} previous={previous} next={next} />;
   }
   if (project.slug === "estately") {
     return <Estately project={project} previous={previous} next={next} />;

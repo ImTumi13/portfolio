@@ -17,7 +17,11 @@ export default function ProjectCard({ project }: { project: Project }) {
       ) : (
         <div className="project-cover">
           <Image src={project.heroImage} alt="" fill sizes="(max-width: 640px) 80vw, 360px"
-            style={project.slug === "enny-cars" ? { objectFit: "contain", objectPosition: "center", background: "black" } : undefined} />
+            style={project.slug === "enny-cars"
+              ? { objectFit: "contain", objectPosition: "center", background: "black" }
+              : ["stay-finder", "veebeez"].includes(project.slug)
+                ? { objectFit: "contain", objectPosition: "center", background: "var(--paper)" }
+                : undefined} />
         </div>
       )}
       <h3>{project.title.split(/ [—-] /)[0]} <Arrow /></h3>

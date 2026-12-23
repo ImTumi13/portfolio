@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d" fill="#3d3834" font-family="Arial, sans-serif"><title id="t">Stay finder · Explore hotels</title><desc id="d">Search, sort and filter a grid of properties by destination, rating and price. Hearts save favourites.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#f3f1ef" stroke="#afa89f"/>
+<text x="24" y="37" text-anchor="start" font-size="29" font-weight="700" fill="#3d3834">Explore hotels</text>
+<rect x="24" y="55" width="231" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="24" y="88" width="912" height="40" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="42" y="113" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Search destinations, hotels…</text>
+<rect x="24" y="143" width="123" height="32" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="36" y="164" text-anchor="start" font-size="12" font-weight="400" fill="#3d3834">Recommended ▾</text>
+<rect x="155" y="143" width="86" height="32" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="172" y="164" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Filters</text>
+<rect x="24" y="197" width="216" height="161" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M24 197l216 161M240 197l-216 161" stroke="#bcb6ae" fill="none"/>
+<rect x="83.5" y="263.5" width="97" height="28" rx="5" fill="#ffffff" stroke="none"/>
+<text x="132.0" y="281.5" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3834">Hotel photo</text>
+<rect x="203" y="212" width="25" height="25" rx="12" fill="#ffffff" stroke="#afa89f"/>
+<text x="215" y="230" text-anchor="middle" font-size="16" font-weight="400" fill="#3d3834">♡</text>
+<text x="24" y="380" text-anchor="start" font-size="12" font-weight="700" fill="#3d3834">Hostel One Lagos</text>
+<text x="204" y="380" text-anchor="start" font-size="12" font-weight="400" fill="#3d3834">★ 4.2</text>
+<rect x="24" y="395" width="106" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<text x="24" y="423" text-anchor="start" font-size="14" font-weight="700" fill="#3d3834">$25 / night</text>
+<rect x="24" y="444" width="216" height="156" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M24 444l216 156M240 444l-216 156" stroke="#bcb6ae" fill="none"/>
+<rect x="255" y="197" width="216" height="161" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M255 197l216 161M471 197l-216 161" stroke="#bcb6ae" fill="none"/>
+<rect x="314.5" y="263.5" width="97" height="28" rx="5" fill="#ffffff" stroke="none"/>
+<text x="363.0" y="281.5" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3834">Hotel photo</text>
+<rect x="434" y="212" width="25" height="25" rx="12" fill="#ffffff" stroke="#afa89f"/>
+<text x="446" y="230" text-anchor="middle" font-size="16" font-weight="400" fill="#3d3834">♡</text>
+<text x="255" y="380" text-anchor="start" font-size="12" font-weight="700" fill="#3d3834">Mandarin Oriental Bangkok</text>
+<text x="435" y="380" text-anchor="start" font-size="12" font-weight="400" fill="#3d3834">★ 4.8</text>
+<rect x="255" y="395" width="106" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<text x="255" y="423" text-anchor="start" font-size="14" font-weight="700" fill="#3d3834">$420 / night</text>
+<rect x="255" y="444" width="216" height="156" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M255 444l216 156M471 444l-216 156" stroke="#bcb6ae" fill="none"/>
+<rect x="486" y="197" width="216" height="161" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M486 197l216 161M702 197l-216 161" stroke="#bcb6ae" fill="none"/>
+<rect x="545.5" y="263.5" width="97" height="28" rx="5" fill="#ffffff" stroke="none"/>
+<text x="594.0" y="281.5" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3834">Hotel photo</text>
+<rect x="665" y="212" width="25" height="25" rx="12" fill="#ffffff" stroke="#afa89f"/>
+<text x="677" y="230" text-anchor="middle" font-size="16" font-weight="400" fill="#3d3834">♡</text>
+<text x="486" y="380" text-anchor="start" font-size="12" font-weight="700" fill="#3d3834">Clayoquot Wilderness Lodge</text>
+<text x="666" y="380" text-anchor="start" font-size="12" font-weight="400" fill="#3d3834">★ 4.9</text>
+<rect x="486" y="395" width="106" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<text x="486" y="423" text-anchor="start" font-size="14" font-weight="700" fill="#3d3834">$1,900 / night</text>
+<rect x="486" y="444" width="216" height="156" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M486 444l216 156M702 444l-216 156" stroke="#bcb6ae" fill="none"/>
+<rect x="717" y="197" width="216" height="161" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M717 197l216 161M933 197l-216 161" stroke="#bcb6ae" fill="none"/>
+<rect x="776.5" y="263.5" width="97" height="28" rx="5" fill="#ffffff" stroke="none"/>
+<text x="825.0" y="281.5" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3834">Hotel photo</text>
+<rect x="896" y="212" width="25" height="25" rx="12" fill="#ffffff" stroke="#afa89f"/>
+<text x="908" y="230" text-anchor="middle" font-size="16" font-weight="400" fill="#3d3834">♡</text>
+<text x="717" y="380" text-anchor="start" font-size="12" font-weight="700" fill="#3d3834">Badrutt’s Palace</text>
+<text x="897" y="380" text-anchor="start" font-size="12" font-weight="400" fill="#3d3834">★ 4.8</text>
+<rect x="717" y="395" width="106" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<text x="717" y="423" text-anchor="start" font-size="14" font-weight="700" fill="#3d3834">$1,450 / night</text>
+<rect x="717" y="444" width="216" height="156" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M717 444l216 156M933 444l-216 156" stroke="#bcb6ae" fill="none"/>
+</svg>

@@ -57,3 +57,22 @@
   .frame { padding: 0 3% 3%; }
   .facts div:first-child { width: 100%; }
 }
+
+.stay h1 { font-size: clamp(60px, 7vw, 98px); white-space: nowrap; }
+.stay h1 svg { color: #ad683d; }
+.stay .facts { margin-bottom: 0; }
+.stay section { scroll-margin-top: 30px; }
+.flow, .flow a { display: flex; align-items: center; }
+.flow {
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin-block: 20px var(--space);
+  font: 600 clamp(19px, 2vw, 26px)/1.35 var(--hand);
+}
+.flow a { gap: 24px; min-height: 44px; }
+.flow a:hover { text-decoration: underline; }
+@media (max-width: 800px) {
+  .stay h1 { font-size: clamp(55px, 16vw, 95px); }
+  .flow { column-gap: 10px; }
+  .flow a { gap: 10px; }
+}
