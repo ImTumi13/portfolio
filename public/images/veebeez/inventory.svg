@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="482" viewBox="0 0 960 482" role="img" aria-labelledby="t d" fill="#3d3834" font-family="Arial, sans-serif"><title id="t">Veebeez · Inventory</title><desc id="d">Admin sidebar, search, stock summary cards, filters and inventory table.</desc>
+<rect x="0" y="0" width="960" height="482" rx="0" fill="#f3f1ef" stroke="#afa89f"/>
+<rect x="0" y="0" width="165" height="482" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="16" y="33" text-anchor="start" font-size="16" font-weight="700" fill="#3d3834">Veebeez Admin</text>
+<text x="22" y="89" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Dashboard</text>
+<text x="22" y="130" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Analytics</text>
+<text x="22" y="171" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Orders</text>
+<text x="22" y="212" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Customers</text>
+<text x="22" y="253" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Products</text>
+<rect x="8" y="271" width="149" height="34" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<text x="22" y="294" text-anchor="start" font-size="14" font-weight="700" fill="#3d3834">Inventory</text>
+<text x="22" y="335" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Categories</text>
+<text x="22" y="376" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Bundles</text>
+<text x="22" y="417" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Feedback</text>
+<rect x="181" y="12" width="185" height="31" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="195" y="33" text-anchor="start" font-size="13" font-weight="400" fill="#3d3834">Project   /   E-commerce</text>
+<text x="649" y="33" text-anchor="start" font-size="13" font-weight="400" fill="#3d3834">Search</text>
+<text x="814" y="33" text-anchor="start" font-size="14" font-weight="700" fill="#3d3834">Admin account</text>
+<text x="184" y="84" text-anchor="start" font-size="25" font-weight="700" fill="#3d3834">Inventory</text>
+<rect x="184" y="97" width="220" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="184" y="120" width="185" height="76" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="198" y="148" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Tracked items</text>
+<text x="198" y="179" text-anchor="start" font-size="18" font-weight="700" fill="#3d3834">15</text>
+<rect x="382" y="120" width="185" height="76" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="396" y="148" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Low stock</text>
+<text x="396" y="179" text-anchor="start" font-size="18" font-weight="700" fill="#3d3834">5</text>
+<rect x="580" y="120" width="185" height="76" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="594" y="148" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Out of stock</text>
+<text x="594" y="179" text-anchor="start" font-size="18" font-weight="700" fill="#3d3834">0</text>
+<text x="191" y="240" text-anchor="start" font-size="13" font-weight="400" fill="#3d3834">Showing 15 of 15 items</text>
+<text x="678" y="241" text-anchor="start" font-size="13" font-weight="400" fill="#3d3834">Adjustment history     |     More filters</text>
+<rect x="184" y="269" width="755" height="202" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="196" y="297" text-anchor="start" font-size="12" font-weight="700" fill="#3d3834">Product</text>
+<rect x="196" y="322" width="162" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="196" y="353" width="162" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="196" y="384" width="162" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="196" y="415" width="162" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="196" y="446" width="162" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<text x="393" y="297" text-anchor="start" font-size="12" font-weight="700" fill="#3d3834">SKU</text>
+<rect x="393" y="322" width="98" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="393" y="353" width="98" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="393" y="384" width="98" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="393" y="415" width="98" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="393" y="446" width="98" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<text x="513" y="297" text-anchor="start" font-size="12" font-weight="700" fill="#3d3834">Stock</text>
+<rect x="513" y="322" width="20" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="513" y="353" width="20" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="513" y="384" width="20" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="513" y="415" width="20" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="513" y="446" width="20" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<text x="571" y="297" text-anchor="start" font-size="12" font-weight="700" fill="#3d3834">Threshold</text>
+<rect x="571" y="322" width="20" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="571" y="353" width="20" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="571" y="384" width="20" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="571" y="415" width="20" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="571" y="446" width="20" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<text x="655" y="297" text-anchor="start" font-size="12" font-weight="700" fill="#3d3834">Status</text>
+<rect x="655" y="316" width="74" height="20" rx="6" fill="#f3f1ef" stroke="#afa89f"/>
+<text x="692" y="330" text-anchor="middle" font-size="11" font-weight="400" fill="#3d3834">Low stock</text>
+<rect x="655" y="347" width="74" height="20" rx="6" fill="#f3f1ef" stroke="#afa89f"/>
+<text x="692" y="361" text-anchor="middle" font-size="11" font-weight="400" fill="#3d3834">In stock</text>
+<rect x="655" y="378" width="74" height="20" rx="6" fill="#f3f1ef" stroke="#afa89f"/>
+<text x="692" y="392" text-anchor="middle" font-size="11" font-weight="400" fill="#3d3834">In stock</text>
+<rect x="655" y="409" width="74" height="20" rx="6" fill="#f3f1ef" stroke="#afa89f"/>
+<text x="692" y="423" text-anchor="middle" font-size="11" font-weight="400" fill="#3d3834">In stock</text>
+<rect x="655" y="440" width="74" height="20" rx="6" fill="#f3f1ef" stroke="#afa89f"/>
+<text x="692" y="454" text-anchor="middle" font-size="11" font-weight="400" fill="#3d3834">In stock</text>
+<text x="744" y="297" text-anchor="start" font-size="12" font-weight="700" fill="#3d3834">Zoho sync</text>
+<rect x="744" y="322" width="62" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="744" y="353" width="62" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="744" y="384" width="62" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="744" y="415" width="62" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="744" y="446" width="62" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<text x="847" y="297" text-anchor="start" font-size="12" font-weight="700" fill="#3d3834">Actions</text>
+<rect x="847" y="316" width="60" height="20" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="877" y="330" text-anchor="middle" font-size="11" font-weight="700" fill="#3d3834">Adjust</text>
+<rect x="847" y="347" width="60" height="20" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="877" y="361" text-anchor="middle" font-size="11" font-weight="700" fill="#3d3834">Adjust</text>
+<rect x="847" y="378" width="60" height="20" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="877" y="392" text-anchor="middle" font-size="11" font-weight="700" fill="#3d3834">Adjust</text>
+<rect x="847" y="409" width="60" height="20" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="877" y="423" text-anchor="middle" font-size="11" font-weight="700" fill="#3d3834">Adjust</text>
+<rect x="847" y="440" width="60" height="20" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<text x="877" y="454" text-anchor="middle" font-size="11" font-weight="700" fill="#3d3834">Adjust</text>
+</svg>

@@ -82,7 +82,7 @@ export const projects: Project[] = [
     subtitle:
       "A beauty shop and the tools behind its orders and inventory.",
     heroImage: "/images/veebeez-storefront.png",
-    url: "",
+    url: "https://thevaleriebrand.co",
     stats: [
       { value: "12 weeks", label: "Timeline" },
       { value: "2026", label: "Year" },

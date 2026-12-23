@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d" fill="#3d3834" font-family="Arial, sans-serif"><title id="t">Veebeez · Store</title><desc id="d">Navigation, search and cart above a campaign photo, Shop Now and category tiles.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#f3f1ef" stroke="#afa89f"/>
+<rect x="0" y="0" width="960" height="64" rx="0" fill="#ffffff" stroke="#afa89f"/>
+<text x="30" y="38" text-anchor="start" font-size="18" font-weight="700" fill="#3d3834">Veebeez Store</text>
+<text x="325" y="38" text-anchor="middle" font-size="13" font-weight="400" fill="#3d3834">Categories</text>
+<text x="422" y="38" text-anchor="middle" font-size="13" font-weight="400" fill="#3d3834">New Arrivals</text>
+<text x="519" y="38" text-anchor="middle" font-size="13" font-weight="400" fill="#3d3834">Shop</text>
+<text x="616" y="38" text-anchor="middle" font-size="13" font-weight="400" fill="#3d3834">Bundles</text>
+<rect x="815" y="14" width="116" height="36" rx="18" fill="#3d3834" stroke="#3d3834"/>
+<text x="873.0" y="37" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Search / Cart</text>
+<rect x="0" y="64" width="960" height="384" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M0 64l960 384M960 64l-960 384" stroke="#bcb6ae" fill="none"/>
+<text x="760" y="235" text-anchor="middle" font-size="16" font-weight="700" fill="#3d3834">Campaign photo</text>
+<rect x="40" y="136" width="456" height="218" rx="10" fill="#ffffff" stroke="none"/>
+<text x="62" y="183" text-anchor="start" font-size="31" font-weight="700" fill="#3d3834">Everything you need</text>
+<text x="62" y="220" text-anchor="start" font-size="31" font-weight="700" fill="#3d3834">to look and feel your best.</text>
+<rect x="62" y="248" width="345" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="62" y="264" width="295" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="62" y="294" width="142" height="36" rx="18" fill="#3d3834" stroke="#3d3834"/>
+<text x="133.0" y="317" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Shop Now</text>
+<text x="48" y="501" text-anchor="start" font-size="23" font-weight="700" fill="#3d3834">Shop By Categories</text>
+<text x="841" y="501" text-anchor="start" font-size="14" font-weight="400" fill="#3d3834">Shop all →</text>
+<rect x="48" y="517" width="242" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="48" y="543" width="135" height="57" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M48 543l135 57M183 543l-135 57" stroke="#bcb6ae" fill="none"/>
+<rect x="194" y="543" width="135" height="57" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M194 543l135 57M329 543l-135 57" stroke="#bcb6ae" fill="none"/>
+<rect x="340" y="543" width="135" height="57" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M340 543l135 57M475 543l-135 57" stroke="#bcb6ae" fill="none"/>
+<rect x="486" y="543" width="135" height="57" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M486 543l135 57M621 543l-135 57" stroke="#bcb6ae" fill="none"/>
+<rect x="632" y="543" width="135" height="57" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M632 543l135 57M767 543l-135 57" stroke="#bcb6ae" fill="none"/>
+<rect x="778" y="543" width="135" height="57" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M778 543l135 57M913 543l-135 57" stroke="#bcb6ae" fill="none"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d" fill="#3d3834" font-family="Arial, sans-serif"><title id="t">Veebeez · Booking</title><desc id="d">Service collections on the left and booking summary with Continue on the right.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#f3f1ef" stroke="#afa89f"/>
+<rect x="0" y="0" width="960" height="64" rx="0" fill="#ffffff" stroke="#afa89f"/>
+<text x="30" y="38" text-anchor="start" font-size="18" font-weight="700" fill="#3d3834">The Valerie Brand</text>
+<text x="325" y="38" text-anchor="middle" font-size="13" font-weight="400" fill="#3d3834">Book</text>
+<text x="422" y="38" text-anchor="middle" font-size="13" font-weight="400" fill="#3d3834">My bookings</text>
+<text x="519" y="38" text-anchor="middle" font-size="13" font-weight="400" fill="#3d3834">FAQs</text>
+<rect x="815" y="14" width="116" height="36" rx="18" fill="#3d3834" stroke="#3d3834"/>
+<text x="873.0" y="37" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Sign in</text>
+<text x="50" y="109" text-anchor="start" font-size="13" font-weight="400" fill="#3d3834">Services    /    Service &amp; Schedule    /    Your Details</text>
+<text x="50" y="150" text-anchor="start" font-size="26" font-weight="700" fill="#3d3834">What are we booking you in for,</text>
+<text x="50" y="180" text-anchor="start" font-size="26" font-weight="700" fill="#3d3834">love?</text>
+<rect x="50" y="201" width="350" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="50" y="235" width="172" height="114" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M50 235l172 114M222 235l-172 114" stroke="#bcb6ae" fill="none"/>
+<rect x="52.5" y="278.0" width="167" height="28" rx="5" fill="#ffffff" stroke="none"/>
+<text x="136.0" y="296.0" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3834">Washing &amp; Texturizing</text>
+<rect x="232" y="235" width="172" height="114" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M232 235l172 114M404 235l-172 114" stroke="#bcb6ae" fill="none"/>
+<rect x="262.5" y="278.0" width="111" height="28" rx="5" fill="#ffffff" stroke="none"/>
+<text x="318.0" y="296.0" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3834">Lash Services</text>
+<rect x="414" y="235" width="172" height="114" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M414 235l172 114M586 235l-172 114" stroke="#bcb6ae" fill="none"/>
+<rect x="444.5" y="278.0" width="111" height="28" rx="5" fill="#ffffff" stroke="none"/>
+<text x="500.0" y="296.0" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3834">Hair Services</text>
+<rect x="50" y="359" width="172" height="114" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M50 359l172 114M222 359l-172 114" stroke="#bcb6ae" fill="none"/>
+<rect x="80.5" y="402.0" width="111" height="28" rx="5" fill="#ffffff" stroke="none"/>
+<text x="136.0" y="420.0" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3834">Nail Services</text>
+<rect x="232" y="359" width="172" height="114" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M232 359l172 114M404 359l-172 114" stroke="#bcb6ae" fill="none"/>
+<rect x="245.0" y="402.0" width="146" height="28" rx="5" fill="#ffffff" stroke="none"/>
+<text x="318.0" y="420.0" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3834">Natural Hairstyles</text>
+<rect x="414" y="359" width="172" height="114" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M414 359l172 114M586 359l-172 114" stroke="#bcb6ae" fill="none"/>
+<rect x="430.5" y="402.0" width="139" height="28" rx="5" fill="#ffffff" stroke="none"/>
+<text x="500.0" y="420.0" text-anchor="middle" font-size="12" font-weight="700" fill="#3d3834">Pedicure Services</text>
+<rect x="50" y="483" width="172" height="114" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M50 483l172 114M222 483l-172 114" stroke="#bcb6ae" fill="none"/>
+<rect x="232" y="483" width="172" height="114" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M232 483l172 114M404 483l-172 114" stroke="#bcb6ae" fill="none"/>
+<rect x="414" y="483" width="172" height="114" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M414 483l172 114M586 483l-172 114" stroke="#bcb6ae" fill="none"/>
+<rect x="615" y="256" width="307" height="260" rx="6" fill="#ffffff" stroke="#afa89f"/>
+<rect x="634" y="278" width="89" height="106" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M634 278l89 106M723 278l-89 106" stroke="#bcb6ae" fill="none"/>
+<text x="740" y="306" text-anchor="start" font-size="17" font-weight="700" fill="#3d3834">The Valerie Brand</text>
+<rect x="740" y="325" width="148" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="740" y="342" width="125" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="740" y="359" width="118" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<text x="635" y="416" text-anchor="start" font-size="13" font-weight="400" fill="#3d3834">Select at least one service</text>
+<rect x="635" y="447" width="266" height="36" rx="18" fill="#3d3834" stroke="#3d3834"/>
+<text x="768.0" y="470" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Continue →</text>
+</svg>

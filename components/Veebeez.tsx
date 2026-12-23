@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import type { Project, ProjectFeature } from "@/data/projects";
 import { Arrow, Star } from "./Marks";
 import Footer from "./sections/Footer";
+import { Landing, Gallery, DesignFiles } from "./VeebeezGallery";
 import styles from "./Veebeez.module.css";
 
 type ScreenProps = {
@@ -85,11 +86,14 @@ export default function Veebeez({ project, previous, next }: {
           </div>
           <div>
             <p>{project.subtitle}</p>
-            <a href="#project" className="button solid">Explore the project <Arrow direction="down" /></a>
+            <div className={styles.actions}>
+              <a href={project.url} className="button solid">Visit Veebeez <Arrow /></a>
+              <a href="#project" className="inline-link">Explore the project <Arrow direction="down" /></a>
+            </div>
           </div>
         </header>
 
-        <Screen src={project.heroImage} title="Veebeez storefront" cover />
+        <Landing />
         <dl className={styles.facts}>
           <div><dt>My role</dt><dd>{role}</dd></div>
           <div><dt>Client</dt><dd>{project.client}</dd></div>
@@ -108,6 +112,7 @@ export default function Veebeez({ project, previous, next }: {
           </Spread>
         </section>
 
+        <Gallery />
         <Feature feature={shop}>
           <Screen src={shop.desktopImage} title="Hot picks" position="center 26%"
             description="A featured collection sits beside individual products so shoppers can browse either way." />
@@ -123,6 +128,7 @@ export default function Veebeez({ project, previous, next }: {
           {notes && <Screen src={notes.image} title="Inventory status" description={notes.caption} />}
         </Feature>
 
+        <DesignFiles />
         <section className={styles.section}>
           {notes && (
             <Spread title="Design notes">

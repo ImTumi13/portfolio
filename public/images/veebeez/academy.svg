@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d" fill="#3d3834" font-family="Arial, sans-serif"><title id="t">Veebeez · Academy</title><desc id="d">Hero with classroom photography, course search and work examples beneath a navigation bar.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#f3f1ef" stroke="#afa89f"/>
+<rect x="0" y="0" width="960" height="64" rx="0" fill="#ffffff" stroke="#afa89f"/>
+<text x="30" y="38" text-anchor="start" font-size="18" font-weight="700" fill="#3d3834">Veebeez Academy</text>
+<text x="325" y="38" text-anchor="middle" font-size="13" font-weight="400" fill="#3d3834">Courses</text>
+<text x="422" y="38" text-anchor="middle" font-size="13" font-weight="400" fill="#3d3834">Contact</text>
+<text x="519" y="38" text-anchor="middle" font-size="13" font-weight="400" fill="#3d3834">Booking</text>
+<rect x="815" y="14" width="116" height="36" rx="18" fill="#3d3834" stroke="#3d3834"/>
+<text x="873.0" y="37" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Register / Login</text>
+<rect x="0" y="64" width="960" height="500" rx="6" fill="#dedad6" stroke="#afa89f"/>
+<path d="M0 64l960 500M960 64l-960 500" stroke="#bcb6ae" fill="none"/>
+<text x="760" y="297" text-anchor="middle" font-size="17" font-weight="700" fill="#3d3834">Classroom photo</text>
+<rect x="35" y="126" width="474" height="306" rx="10" fill="#ffffff" stroke="none"/>
+<text x="55" y="190" text-anchor="start" font-size="41" font-weight="700" fill="#3d3834">Master the Craft.</text>
+<text x="55" y="240" text-anchor="start" font-size="41" font-weight="700" fill="#3d3834">Build the Business.</text>
+<rect x="55" y="278" width="360" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="55" y="296" width="300" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="55" y="314" width="325" height="6" rx="3" fill="#c8c3bd" stroke="none"/>
+<rect x="55" y="353" width="165" height="36" rx="18" fill="#3d3834" stroke="#3d3834"/>
+<text x="137.5" y="376" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Find Courses</text>
+<text x="250" y="376" text-anchor="start" font-size="15" font-weight="700" fill="#3d3834">▷   See Our Work</text>
+</svg>
