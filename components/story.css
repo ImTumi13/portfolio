@@ -3,7 +3,7 @@
 .story-intro h1 { font-size: clamp(68px,8vw,118px); }
 .descriptor, .profile figcaption { font: 500 clamp(27px,2.5vw,40px)/1.1 var(--hand); color: var(--ink); padding-top: 14px; }
 .profile figure { width: 77%; max-width: 380px; margin: auto; padding: 4%; transform: rotate(4deg); text-align: center; }
-.profile img { aspect-ratio: .88; object-fit: cover; object-position: top; }
+.profile img { width: 100%; height: auto; }
 .story-cover { padding: 3%; transform: rotate(2.5deg); }
 .preview { position: relative; aspect-ratio: 1.36; }
 .preview img { object-fit: cover; object-position: top; }
@@ -25,6 +25,15 @@
 .story-text section > * + * { margin-top: 21px; }
 .story-text ul { padding-left: 21px; list-style-type: disc; }
 .story-text li { padding: 4px; }
+.about-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(14px, 2vw, 26px);
+  border-top: 1px solid var(--line);
+  padding: 22px 0;
+}
+.about-steps .circled { flex: none; }
+.about-steps h3 { font: 400 26px/1.35 var(--note); color: var(--ink); }
 .story-text li::marker { color: var(--pen); }
 .story-text .preview-link { border: 9px solid white; box-shadow: 1px 6px 24px #29190017; }
 .screen-gallery { display: grid; gap: 18px; grid-template-columns: repeat(3,1fr); }

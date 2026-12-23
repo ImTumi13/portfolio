@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Arrow, Scribble } from "@/components/Marks";
+import { steps } from "@/data/process";
 import Footer from "@/components/sections/Footer";
 import Testimonials from "@/components/sections/Testimonials";
 import "@/components/story.css";
@@ -23,7 +24,13 @@ export default function AboutPage() {
             <Link className="inline-link" href="/#work">See my work <Arrow /></Link>
           </div>
           <figure className="paper taped">
-            <Image src="/images/portrait.jpg" alt="Lase in a green polo and cap" width="420" height="560" />
+            <Image
+              src="/images/lase-about.jpg"
+              alt="Lase taking a mirror selfie in a black cap, cream polo and jeans"
+              width={600}
+              height={800}
+              sizes="(max-width: 800px) min(58vw, 340px), min(29vw, 340px)"
+            />
             <figcaption>Hi, it’s me!</figcaption>
           </figure>
         </div>
@@ -44,7 +51,21 @@ export default function AboutPage() {
             <section>
               <h2>How I make decisions</h2>
               <p>Can someone work out what to do next? Does the interface feel good to use? Will it solve the problem the business came to me with? I keep coming back to those three questions, especially when there’s a feature I’m tempted to add.</p>
-              <Link href="/#process" className="inline-link">My process <Arrow /></Link>
+            </section>
+            <section id="process" aria-labelledby="process-title">
+              <h2 id="process-title">My <em>process.<Scribble /></em></h2>
+              <ol className="about-steps">
+                {steps.map(([title, description], index) => (
+                  <li key={title}>
+                    <span className="circled" aria-hidden="true">{index + 1}</span>
+                    <div>
+                      <h3>{title}</h3>
+                      <p>{description}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+              <Link href="/#process" className="inline-link">See the process in action <Arrow /></Link>
             </section>
             <section>
               <h2>Beyond the screen</h2>

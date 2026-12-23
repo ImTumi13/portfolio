@@ -4,14 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Arrow, Scribble, Star } from "../Marks";
+import { steps } from "@/data/process";
 import styles from "./HowIWork.module.css";
-
-const steps = [
-  ["Listen", "I ask what your customers are trying to do and where they get stuck."],
-  ["Sketch", "I map out the steps and sketch a few ways to get there."],
-  ["Prototype", "I turn the sketches into screens you can click through, then refine them with your feedback."],
-  ["Launch", "I share the design files and work with developers to check the details as they build."],
-];
 
 // An illustrated example of the steps, from the brief to the finished screens.
 function Sheet({ index, visible }: { index: number; visible: boolean }) {
