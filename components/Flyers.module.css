@@ -42,3 +42,23 @@
   .screens figure { width: min(100%, 360px); margin-inline: auto; }
   .logos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+.index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-top: 28px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.index a { padding-block: 5px; border-bottom: 1px solid var(--line); }
+.index a:hover { border-color: currentColor; }
+.index + .collection { margin-top: 24px; }
+.poster, .signup, .food { display: grid; gap: 32px 4%; }
+@media (min-width: 721px) {
+  .poster { grid-template-columns: 38fr 62fr; }
+  .signup { grid-template-columns: 61fr 39fr; }
+  .food { grid-template-columns: 58fr 42fr; }
+  .food figure:nth-child(2) { grid-area: 1 / 2 / 3 / 3; }
+  .pair figure:last-child:nth-child(odd) { grid-column: 1 / -1; width: 48%; justify-self: center; }
+}

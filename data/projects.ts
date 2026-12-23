@@ -355,9 +355,7 @@ export const projects: Project[] = [
   {
     slug: "flyers-and-more",
     title: "Flyers and More",
-    subtitle: collections.some(({ layout }) => layout === "screens" || layout === "pair")
-      ? "A scrolling collection of design work for print and screen."
-      : "Cologne Room packaging, banners and logo variations.",
+    subtitle: "Poster art, brand materials, recipe cards and mobile interfaces.",
     eyebrow: "Graphic design",
     heroImage: collections[0].images[0].src,
     category: "Graphic design",

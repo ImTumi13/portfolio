@@ -1,7 +1,7 @@
 [
   {
     "title": "Bravery Is Beautiful",
-    "layout": "pair",
+    "layout": "poster",
     "images": [
       {
         "src": "/images/flyers/bravery-poster.webp",
@@ -12,10 +12,114 @@
       },
       {
         "src": "/images/flyers/bravery-framed.webp",
-        "width": 1824,
-        "height": 1368,
+        "width": 1600,
+        "height": 1200,
         "caption": "A framed mockup shows how the Bravery Is Beautiful poster sits in a room.",
         "alt": "A black frame hangs on a pale wall above a wooden table and potted plant. The print pairs a smiling portrait with vertical type."
+      }
+    ],
+    "jump": "Posters"
+  },
+  {
+    "title": "Veebeez recruitment",
+    "layout": "feature",
+    "images": [
+      {
+        "src": "/images/flyers/hiring.webp",
+        "width": 1600,
+        "height": 1200,
+        "caption": "A recruitment flyer for a general manager and stylist, with requirements and application details in one panel.",
+        "alt": "A brown office chair overlaps a cream panel headed “We are hiring!” The flyer asks for two to three years of experience."
+      }
+    ],
+    "jump": "Veebeez"
+  },
+  {
+    "title": "Veebeez Academy",
+    "layout": "pair",
+    "images": [
+      {
+        "src": "/images/flyers/academy-pass.webp",
+        "width": 1600,
+        "height": 2133,
+        "caption": "Participant pass for the two-day sew-in masterclass.",
+        "alt": "A brown and cream Veebeez Academy badge hangs from a printed strap with a silver clip."
+      },
+      {
+        "src": "/images/flyers/academy-lanyard.webp",
+        "width": 1600,
+        "height": 2133,
+        "caption": "A repeating VA monogram carries the academy identity along the lanyard.",
+        "alt": "A brown lanyard with white Veebeez Academy lettering and a metal clasp lies diagonally on a pale surface."
+      }
+    ]
+  },
+  {
+    "title": "Recipe cards",
+    "layout": "food",
+    "images": [
+      {
+        "src": "/images/flyers/chickwhizz.webp",
+        "width": 1600,
+        "height": 1576,
+        "caption": "The Double Chickwhizz card pairs a sandwich cross-section with step-by-step assembly instructions.",
+        "alt": "A layered chicken sandwich sits at the top right of a cream card with separate ingredients and method lists."
+      },
+      {
+        "src": "/images/flyers/peppered-noodles.webp",
+        "width": 1600,
+        "height": 5716,
+        "caption": "A long recipe card breaks down the preparation of peppered noodles with turkey, beef and sausage.",
+        "alt": "A bowl of noodles sits beside the title above a tall column of ingredient lists and numbered cooking stages."
+      },
+      {
+        "src": "/images/flyers/noodles.webp",
+        "width": 1600,
+        "height": 2196,
+        "caption": "A compact noodle recipe keeps the ingredients and cooking method on one page.",
+        "alt": "A black bowl filled with noodles and sliced peppers overlaps the upper corner of a beige recipe sheet."
+      }
+    ],
+    "jump": "Recipes"
+  },
+  {
+    "title": "Cocktails and mocktails",
+    "layout": "pair",
+    "images": [
+      {
+        "src": "/images/flyers/mojito.webp",
+        "width": 1600,
+        "height": 1496,
+        "caption": "The classic mojito card finishes with a tip on muddling mint.",
+        "alt": "A tall glass of mint and lime sits beside a list of ingredients including white rum, followed by mixing steps."
+      },
+      {
+        "src": "/images/flyers/virgin-mojito.webp",
+        "width": 1600,
+        "height": 1456,
+        "caption": "The alcohol-free mojito variation swaps rum for a mix of lime, mint and soda.",
+        "alt": "A mint sprig and lime slice top a clear glass on a card headed Virgin Mojito."
+      },
+      {
+        "src": "/images/flyers/cosmopolitan.webp",
+        "width": 1600,
+        "height": 1416,
+        "caption": "A cranberry and citrus mocktail served in a chilled cocktail glass.",
+        "alt": "A ruby-red Virgin Cosmopolitan with a lime wheel sits above instructions for shaking and straining the drink."
+      },
+      {
+        "src": "/images/flyers/margarita.webp",
+        "width": 1600,
+        "height": 1456,
+        "caption": "The virgin margarita card opens with instructions for a salted rim.",
+        "alt": "A pale green drink with a lime wedge illustrates a recipe for a citrus mocktail."
+      },
+      {
+        "src": "/images/flyers/pina-colada.webp",
+        "width": 1600,
+        "height": 1404,
+        "caption": "A blended pineapple and coconut mocktail with a note on adjusting the texture.",
+        "alt": "A creamy Virgin Piña Colada with a pineapple garnish stands beside the ingredients and blender instructions."
       }
     ]
   },
@@ -25,15 +129,15 @@
     "images": [
       {
         "src": "/images/flyers/property-home.webp",
-        "width": 942,
-        "height": 2048,
+        "width": 960,
+        "height": 2087,
         "caption": "The home screen pairs property search with shortcuts to five categories.",
         "alt": "A greeting for David Ebuka appears above a search field, property categories, a free listing offer and a row of top picks."
       },
       {
         "src": "/images/flyers/property-home-alt.webp",
-        "width": 942,
-        "height": 2048,
+        "width": 960,
+        "height": 2087,
         "caption": "An alternate home screen highlights the option to list a property for free.",
         "alt": "A greeting for James Jacob appears above category icons, a blue Add Your Property banner, rent and buy tabs and a map shortcut."
       },
@@ -53,19 +157,20 @@
       },
       {
         "src": "/images/flyers/property-details.webp",
-        "width": 520,
-        "height": 2048,
+        "width": 960,
+        "height": 3780,
         "caption": "The listing brings amenities, agent contact and a viewing request together.",
         "alt": "A bedroom photo leads into a Lekki Phase 1 apartment description, amenities, agent card and map. The bottom bar shows ₦7 million yearly rent and Schedule a Viewing."
       },
       {
         "src": "/images/flyers/renter-profile.webp",
-        "width": 662,
-        "height": 2048,
+        "width": 960,
+        "height": 2968,
         "caption": "A renter’s profile puts saved homes, viewings and active listings in one place.",
         "alt": "A verified renter badge sits above counts for eight favourites, five viewings and three active listings, followed by account, preference and support menus."
       }
-    ]
+    ],
+    "jump": "Property app"
   },
   {
     "title": "Property conversations",
@@ -73,22 +178,22 @@
     "images": [
       {
         "src": "/images/flyers/inbox-mockup.webp",
-        "width": 1310,
-        "height": 1863,
+        "width": 1412,
+        "height": 2006,
         "caption": "A handheld mockup shows the property inbox at phone scale.",
         "alt": "A hand holds a phone with three online contacts above a list of property conversations. Chats is selected in the bottom bar."
       },
       {
         "src": "/images/flyers/inbox.webp",
-        "width": 942,
-        "height": 2048,
+        "width": 960,
+        "height": 2087,
         "caption": "Property labels connect each conversation to the listing it’s about.",
         "alt": "A search field and three online contacts sit above five message previews with timestamps and blue unread counts."
       },
       {
         "src": "/images/flyers/property-chat.webp",
-        "width": 942,
-        "height": 2048,
+        "width": 960,
+        "height": 2087,
         "caption": "A rental conversation moves from payment terms to confirming a viewing.",
         "alt": "Blue and grey messages discuss a flat in Surulere. A voice note appears in the thread, with phone and video controls above."
       }
@@ -96,22 +201,23 @@
   },
   {
     "title": "Volunteer sign-up",
-    "layout": "pair",
+    "layout": "signup",
     "images": [
       {
         "src": "/images/flyers/cleanup-tablet.webp",
-        "width": 1567,
-        "height": 1571,
+        "width": 1600,
+        "height": 1604,
         "caption": "The tablet layout places the Elegushi Beach cleanup invitation beside the volunteer sign-up form.",
         "alt": "A landscape tablet shows volunteers working outdoors on the left and a registration form with a Google sign-up option on the right."
       },
       {
         "src": "/images/flyers/cleanup-mobile.webp",
-        "width": 1248,
-        "height": 1985,
+        "width": 1261,
+        "height": 2006,
         "caption": "On mobile, the volunteer form uses a single column with email and Google sign-up options.",
         "alt": "A phone on a wooden ledge shows name, email and masked password fields above Sign Up, Continue with Google and a sign-in link."
       }
-    ]
+    ],
+    "jump": "Sign-up"
   }
 ]
