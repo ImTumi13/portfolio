@@ -17,7 +17,7 @@ export default function Hero() {
           <Star className="spark s1"/><Star className="spark s2" />
         </h1>
         <p className="tagline">I design products that feel <em>natural.<Scribble /></em></p>
-        <p className="summary">I’m a product designer in Lagos, Nigeria. I learned to spot the smallest details working as a nail technician.</p>
+        <p className="summary">Product &amp; brand designer in Lagos, Nigeria. Research-driven design, built around people and business goals.</p>
         <div className="actions">
           <a className="button solid" href="#work">See my work <Arrow direction="down" /></a>
           <a className="button hollow" href="#contact">Let’s talk <Arrow /></a>
