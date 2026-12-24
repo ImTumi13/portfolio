@@ -1,3 +1,4 @@
+import WorkCarousel from "@/components/WorkCarousel";
 import ProjectCard from "@/components/ProjectCard";
 import { projects } from "@/data/projects";
 import { Scribble } from "@/components/Marks";
@@ -12,7 +13,7 @@ const drips = [
 
 export default function SelectedWork() {
   return (
-    <section id="work" className="work-ink">
+    <section id="work" className="work-ink" aria-labelledby="work-label" aria-roledescription="carousel">
       <svg className="ink-wave" viewBox="0 0 2880 64" preserveAspectRatio="none" aria-hidden="true">
         <path d={`M0 32 ${crest} ${crest} V64 H0Z`} />
       </svg>
@@ -20,12 +21,17 @@ export default function SelectedWork() {
         {Array.from({ length: 11 }, (_, i) => <i key={i} />)}
       </div>
       <div className="chapter">
-        <p className="chapter-label">Selected work</p>
+        <p id="work-label" className="chapter-label">Selected work</p>
         <h2>Things I’ve <em>designed.<Scribble /></em></h2>
-        <div className="gallery">
-          {projects.map(project => <ProjectCard key={project.slug} project={project} />)}
-        </div>
       </div>
+      <WorkCarousel>
+        {projects.map((project, index) => (
+          <div className="work-slide" key={project.slug} role="group" aria-roledescription="slide"
+            aria-label={`${index + 1} of ${projects.length}`}>
+            <ProjectCard project={project} />
+          </div>
+        ))}
+      </WorkCarousel>
       <svg className="ink-drips" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
         {drips.map(([x, r, h]) => (
           <path key={x} d={`M${x - r - 10} 0 q10 0 10 10 V${h} a${r} ${r} 0 0 0 ${2*r} 0 V10 q0 -10 10 -10Z`} />

@@ -32,16 +32,16 @@ export function pagePath(book: HTMLElement, start: Point, page: DOMRect) {
   const gallery = box(".gallery");
   const rail = top(".tools") - 44; // Same anchor as the rotating tool strings.
   const inset = Math.min(48, (chapterLeft - left) * .76);
-  const turn = Math.min(62, (exit - gallery.bottom + page.top) * .48);
+  const turn = Math.min(62, (exit - box(".work-carousel").bottom + page.top) * .48);
 
   // Bend around the title, then sweep across the gap just above the artwork.
-  function sweep(y: number, edge: number) {
+  function sweep(y: number, edge: number, endX = right) {
     return ` V${y - 18}
       C${left},${y + 16} ${left + inset},${y + 9} ${left + inset},${y + 35}
       C${left + inset},${edge - 27} ${left - 2},${edge - 24} ${left},${edge - 8}
       Q${left},${edge} ${chapterLeft},${edge}
       C${w * .36},${edge + 3} ${w * .76},${edge - 3} ${w - chapterLeft},${edge}
-      Q${right},${edge} ${right},${edge + 21}`;
+      Q${endX},${edge} ${endX},${edge + 21}`;
   }
 
   if (narrow) {
@@ -49,9 +49,11 @@ export function pagePath(book: HTMLElement, start: Point, page: DOMRect) {
   } else {
     d += ` C${left - 13},${entry - 175} ${left + 25},${entry - 95} ${left},${entry}`;
   }
-  d += sweep(top("#work .chapter-label"), gallery.top - page.top - Math.min(44, Math.max(29, w * .028)));
-  d += ` C${right},${gallery.top - page.top + 42} ${right},${exit - 155} ${right},${exit - turn * 1.6}
-    C${right},${exit + 5} ${w * .82},${exit - turn} ${w / 2},${exit - turn * .8}
+  // Take the nib beyond the full-width carousel so it never covers a card.
+  const outside = w + 24;
+  d += sweep(top("#work .chapter-label"), gallery.top - page.top - 44, outside);
+  d += ` V${exit - turn * 1.6}
+    C${outside},${exit + 5} ${w * .82},${exit - turn} ${w / 2},${exit - turn * .8}
     S${left},${exit - turn} ${left},${exit + 8}`;
   d += sweep(top("#tools .chapter-label"), rail);
   const contact = top("#contact .chapter-label");

@@ -131,3 +131,45 @@ test("the pen changes ink, draws the tools rail and retraces its stroke on scrol
   await expect(page.locator(".ink-drips")).toHaveCSS("transform", "none");
   expect(await page.locator(".tools").evaluate(el => getComputedStyle(el, "::before").display)).not.toBe("none");
 });
+
+test("Selected Work scrolls, pauses in place, resumes and stops for keyboard browsing", async ({ page }) => {
+  const row = page.locator(".gallery");
+  const position = () => row.evaluate(el => el.getBoundingClientRect().x);
+  const playback = page.locator(".work-playback");
+  await page.locator("#work").evaluate(el => el.scrollIntoView({ behavior: "instant" }));
+  await expect(playback).toHaveAccessibleName("Pause automatic scrolling");
+  const start = await position();
+  await expect.poll(position).toBeLessThan(start - 8);
+  await playback.click();
+  await expect(playback).toHaveAccessibleName("Resume automatic scrolling");
+  const paused = await position();
+  await page.waitForTimeout(350);
+  expect(await position()).toBeCloseTo(paused, 0);
+  await playback.press("Space");
+  await expect.poll(position).toBeLessThan(paused - 8);
+  await page.keyboard.press("Tab");
+  await expect(page.getByRole("button", { name: "Next project" })).toBeFocused();
+  const cards = await page.locator(".project-card").all();
+  for (const card of cards) {
+    await page.keyboard.press("Tab");
+    await expect(card).toBeFocused();
+    await expect(card).toBeInViewport({ ratio: .95 });
+  }
+  await expect(playback).toHaveAccessibleName("Resume automatic scrolling");
+});
+
+test.describe("manual project browsing", () => {
+  test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, reducedMotion: "reduce" });
+
+  test("reduced motion starts paused and the mobile controls wrap both ways", async ({ page }) => {
+    await page.locator("#work").evaluate(el => el.scrollIntoView({ behavior: "instant" }));
+    const cards = page.locator(".project-card");
+    await expect(page.locator(".work-playback")).toHaveAccessibleName("Resume automatic scrolling");
+    await expect(cards.first()).toBeInViewport({ ratio: .95 });
+    await page.getByRole("button", { name: "Previous project" }).tap();
+    await expect(cards.last()).toBeInViewport({ ratio: .95 });
+    await page.getByRole("button", { name: "Next project" }).tap();
+    await expect(cards.first()).toBeInViewport({ ratio: .95 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+  });
+});
